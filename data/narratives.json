@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T16:36:46.739Z",
+  "timestamp": "2026-11-29T16:42:33.616Z",
   "narratives": [
     {
       "id": "infrastructure",
@@ -11,7 +11,8 @@
         "bridge",
         "validator",
         "indexer",
-        "network"
+        "network",
+        "oracle"
       ],
       "topProjects": [
         {
@@ -56,7 +57,7 @@
         "github": 7,
         "social": 0
       },
-      "lastUpdated": "2026-11-28T16:36:46.739Z"
+      "lastUpdated": "2026-11-29T16:42:33.616Z"
     },
     {
       "id": "ai-crypto",
@@ -64,8 +65,9 @@
       "description": "Artificial intelligence meets blockchain",
       "confidence": 1,
       "trendingKeywords": [
-        "agent",
         "bot",
+        "agent",
+        "model",
         "autonomous"
       ],
       "topProjects": [
@@ -88,12 +90,12 @@
           "source": "github"
         },
         {
-          "name": "mandatepay-solana",
+          "name": "sol-copybot",
           "description": "",
           "source": "github"
         },
         {
-          "name": "x402-services",
+          "name": "sol-mandate-agent",
           "description": "",
           "source": "github"
         }
@@ -106,16 +108,16 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 8,
+        "github": 11,
         "social": 0
       },
-      "lastUpdated": "2026-11-28T16:36:46.739Z"
+      "lastUpdated": "2026-11-29T16:42:33.616Z"
     },
     {
       "id": "dev-tools",
       "name": "Developer Tools",
       "description": "Tools and infrastructure for developers",
-      "confidence": 0.9188599999999999,
+      "confidence": 0.91892,
       "trendingKeywords": [
         "deploy",
         "library",
@@ -166,16 +168,19 @@
         "github": 6,
         "social": 0
       },
-      "lastUpdated": "2026-11-28T16:36:46.739Z"
+      "lastUpdated": "2026-11-29T16:42:33.616Z"
     },
     {
       "id": "defi-innovation",
       "name": "DeFi Innovation",
       "description": "Decentralized finance protocols and innovations",
-      "confidence": 0.64,
+      "confidence": 0.8800000000000001,
       "trendingKeywords": [
         "swap",
-        "dex"
+        "dex",
+        "derivative",
+        "liquidity",
+        "vault"
       ],
       "topProjects": [
         {
@@ -201,6 +206,11 @@
           "description": "",
           "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
           "source": "github"
+        },
+        {
+          "name": "atlas-trading-terminal",
+          "description": "",
+          "source": "github"
         }
       ],
       "projectIdeas": [
@@ -211,24 +221,30 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 4,
+        "github": 6,
         "social": 0
       },
-      "lastUpdated": "2026-11-28T16:36:46.739Z"
+      "lastUpdated": "2026-11-29T16:42:33.616Z"
     },
     {
       "id": "social-consumer",
       "name": "Social & Consumer",
       "description": "Social platforms and consumer applications",
-      "confidence": 0.16,
+      "confidence": 0.27999999999999997,
       "trendingKeywords": [
-        "community"
+        "community",
+        "content"
       ],
       "topProjects": [
         {
           "name": "app-monorepo",
           "description": "",
           "url": "https://github.com/OneKeyHQ/app-monorepo",
+          "source": "github"
+        },
+        {
+          "name": "luptrix-core",
+          "description": "",
           "source": "github"
         }
       ],
@@ -240,24 +256,26 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 1,
+        "github": 2,
         "social": 0
       },
-      "lastUpdated": "2026-11-28T16:36:46.739Z"
+      "lastUpdated": "2026-11-29T16:42:33.616Z"
     },
     {
       "id": "gaming-nft",
       "name": "Gaming & NFT",
       "description": "Blockchain gaming and NFT ecosystems",
-      "confidence": 0.1,
+      "confidence": 0.12,
       "trendingKeywords": [
-        "game",
-        "gaming",
-        "NFT",
-        "metaverse",
-        "play-to-earn"
+        "world"
       ],
-      "topProjects": [],
+      "topProjects": [
+        {
+          "name": "Groundgraph",
+          "description": "",
+          "source": "github"
+        }
+      ],
       "projectIdeas": [
         "Create a no-code NFT collection launcher with built-in marketplace",
         "Build a gaming guild management platform with scholarship tracking",
@@ -266,10 +284,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 0,
+        "github": 1,
         "social": 0
       },
-      "lastUpdated": "2026-11-28T16:36:46.739Z"
+      "lastUpdated": "2026-11-29T16:42:33.616Z"
     }
   ]
 }
