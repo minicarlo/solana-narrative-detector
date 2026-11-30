@@ -1,64 +1,6 @@
 {
-  "timestamp": "2026-11-29T16:42:33.616Z",
+  "timestamp": "2026-11-30T20:47:16.037Z",
   "narratives": [
-    {
-      "id": "infrastructure",
-      "name": "Infrastructure",
-      "description": "Core blockchain infrastructure and tooling",
-      "confidence": 1,
-      "trendingKeywords": [
-        "node",
-        "bridge",
-        "validator",
-        "indexer",
-        "network",
-        "oracle"
-      ],
-      "topProjects": [
-        {
-          "name": "solana-web3.js",
-          "description": "",
-          "url": "https://github.com/solana-foundation/solana-web3.js",
-          "source": "github"
-        },
-        {
-          "name": "rango-sdk",
-          "description": "",
-          "url": "https://github.com/rango-exchange/rango-sdk",
-          "source": "github"
-        },
-        {
-          "name": "firedancer",
-          "description": "",
-          "url": "https://github.com/firedancer-io/firedancer",
-          "source": "github"
-        },
-        {
-          "name": "squid-sdk",
-          "description": "",
-          "url": "https://github.com/subsquid/squid-sdk",
-          "source": "github"
-        },
-        {
-          "name": "rango-client",
-          "description": "",
-          "url": "https://github.com/rango-exchange/rango-client",
-          "source": "github"
-        }
-      ],
-      "projectIdeas": [
-        "Build a decentralized RPC load balancer for Solana",
-        "Create a validator performance monitoring dashboard",
-        "Develop a bridge aggregator for cross-chain transfers",
-        "Build an oracle comparison and aggregation service"
-      ],
-      "dataSources": {
-        "helius": 0,
-        "github": 7,
-        "social": 0
-      },
-      "lastUpdated": "2026-11-29T16:42:33.616Z"
-    },
     {
       "id": "ai-crypto",
       "name": "AI x Crypto",
@@ -66,9 +8,7 @@
       "confidence": 1,
       "trendingKeywords": [
         "bot",
-        "agent",
-        "model",
-        "autonomous"
+        "agent"
       ],
       "topProjects": [
         {
@@ -90,12 +30,12 @@
           "source": "github"
         },
         {
-          "name": "sol-copybot",
+          "name": "agentguard-x402-mcp",
           "description": "",
           "source": "github"
         },
         {
-          "name": "sol-mandate-agent",
+          "name": "makefun-solana-sprint",
           "description": "",
           "source": "github"
         }
@@ -111,7 +51,7 @@
         "github": 11,
         "social": 0
       },
-      "lastUpdated": "2026-11-29T16:42:33.616Z"
+      "lastUpdated": "2026-11-30T20:47:16.037Z"
     },
     {
       "id": "dev-tools",
@@ -123,7 +63,7 @@
         "library",
         "testing",
         "framework",
-        "build"
+        "compile"
       ],
       "topProjects": [
         {
@@ -168,27 +108,19 @@
         "github": 6,
         "social": 0
       },
-      "lastUpdated": "2026-11-29T16:42:33.616Z"
+      "lastUpdated": "2026-11-30T20:47:16.037Z"
     },
     {
       "id": "defi-innovation",
       "name": "DeFi Innovation",
       "description": "Decentralized finance protocols and innovations",
-      "confidence": 0.8800000000000001,
+      "confidence": 0.7200000000000001,
       "trendingKeywords": [
-        "swap",
         "dex",
-        "derivative",
-        "liquidity",
-        "vault"
+        "swap",
+        "perp"
       ],
       "topProjects": [
-        {
-          "name": "rango-sdk",
-          "description": "",
-          "url": "https://github.com/rango-exchange/rango-sdk",
-          "source": "github"
-        },
         {
           "name": "squid-sdk",
           "description": "",
@@ -208,7 +140,12 @@
           "source": "github"
         },
         {
-          "name": "atlas-trading-terminal",
+          "name": "solana-memecoin-tracker",
+          "description": "",
+          "source": "github"
+        },
+        {
+          "name": "perppulse-pmamm",
           "description": "",
           "source": "github"
         }
@@ -221,10 +158,61 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 6,
+        "github": 5,
         "social": 0
       },
-      "lastUpdated": "2026-11-29T16:42:33.616Z"
+      "lastUpdated": "2026-11-30T20:47:16.037Z"
+    },
+    {
+      "id": "infrastructure",
+      "name": "Infrastructure",
+      "description": "Core blockchain infrastructure and tooling",
+      "confidence": 0.64,
+      "trendingKeywords": [
+        "validator",
+        "indexer",
+        "network",
+        "bridge",
+        "node"
+      ],
+      "topProjects": [
+        {
+          "name": "firedancer",
+          "description": "",
+          "url": "https://github.com/firedancer-io/firedancer",
+          "source": "github"
+        },
+        {
+          "name": "squid-sdk",
+          "description": "",
+          "url": "https://github.com/subsquid/squid-sdk",
+          "source": "github"
+        },
+        {
+          "name": "rango-client",
+          "description": "",
+          "url": "https://github.com/rango-exchange/rango-client",
+          "source": "github"
+        },
+        {
+          "name": "pumpfun-bonkfun-bot",
+          "description": "",
+          "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
+          "source": "github"
+        }
+      ],
+      "projectIdeas": [
+        "Build a decentralized RPC load balancer for Solana",
+        "Create a validator performance monitoring dashboard",
+        "Develop a bridge aggregator for cross-chain transfers",
+        "Build an oracle comparison and aggregation service"
+      ],
+      "dataSources": {
+        "helius": 0,
+        "github": 4,
+        "social": 0
+      },
+      "lastUpdated": "2026-11-30T20:47:16.037Z"
     },
     {
       "id": "social-consumer",
@@ -233,7 +221,7 @@
       "confidence": 0.27999999999999997,
       "trendingKeywords": [
         "community",
-        "content"
+        "social"
       ],
       "topProjects": [
         {
@@ -243,7 +231,7 @@
           "source": "github"
         },
         {
-          "name": "luptrix-core",
+          "name": "solana-memecoin-tracker",
           "description": "",
           "source": "github"
         }
@@ -259,23 +247,21 @@
         "github": 2,
         "social": 0
       },
-      "lastUpdated": "2026-11-29T16:42:33.616Z"
+      "lastUpdated": "2026-11-30T20:47:16.037Z"
     },
     {
       "id": "gaming-nft",
       "name": "Gaming & NFT",
       "description": "Blockchain gaming and NFT ecosystems",
-      "confidence": 0.12,
+      "confidence": 0.1,
       "trendingKeywords": [
-        "world"
+        "game",
+        "gaming",
+        "NFT",
+        "metaverse",
+        "play-to-earn"
       ],
-      "topProjects": [
-        {
-          "name": "Groundgraph",
-          "description": "",
-          "source": "github"
-        }
-      ],
+      "topProjects": [],
       "projectIdeas": [
         "Create a no-code NFT collection launcher with built-in marketplace",
         "Build a gaming guild management platform with scholarship tracking",
@@ -284,10 +270,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 1,
+        "github": 0,
         "social": 0
       },
-      "lastUpdated": "2026-11-29T16:42:33.616Z"
+      "lastUpdated": "2026-11-30T20:47:16.037Z"
     }
   ]
 }
