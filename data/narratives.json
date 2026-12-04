@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T09:47:27.688Z",
+  "timestamp": "2026-12-04T16:38:16.426Z",
   "narratives": [
     {
       "id": "defi-innovation",
@@ -8,9 +8,9 @@
       "confidence": 1,
       "trendingKeywords": [
         "swap",
-        "dex",
         "perp",
-        "vault"
+        "dex",
+        "liquidity"
       ],
       "topProjects": [
         {
@@ -38,7 +38,7 @@
           "source": "github"
         },
         {
-          "name": "tinderbox",
+          "name": "clearswap-solana-companion",
           "description": "",
           "source": "github"
         }
@@ -51,23 +51,22 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 9,
+        "github": 10,
         "social": 0
       },
-      "lastUpdated": "2026-12-03T09:47:27.688Z"
+      "lastUpdated": "2026-12-04T16:38:16.426Z"
     },
     {
       "id": "infrastructure",
       "name": "Infrastructure",
       "description": "Core blockchain infrastructure and tooling",
-      "confidence": 1,
+      "confidence": 0.96,
       "trendingKeywords": [
         "node",
         "bridge",
-        "indexer",
         "validator",
-        "network",
-        "oracle"
+        "indexer",
+        "network"
       ],
       "topProjects": [
         {
@@ -109,21 +108,21 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 8,
+        "github": 6,
         "social": 0
       },
-      "lastUpdated": "2026-12-03T09:47:27.688Z"
+      "lastUpdated": "2026-12-04T16:38:16.426Z"
     },
     {
       "id": "ai-crypto",
       "name": "AI x Crypto",
       "description": "Artificial intelligence meets blockchain",
-      "confidence": 0.96,
+      "confidence": 0.8400000000000001,
       "trendingKeywords": [
-        "bot",
         "agent",
-        "autonomous",
-        "intelligence"
+        "bot",
+        "intelligence",
+        "autonomous"
       ],
       "topProjects": [
         {
@@ -145,12 +144,12 @@
           "source": "github"
         },
         {
-          "name": "index-data",
+          "name": "solana_intelligence_desk",
           "description": "",
           "source": "github"
         },
         {
-          "name": "axiom-bot",
+          "name": "pm-amm-agent",
           "description": "",
           "source": "github"
         }
@@ -163,10 +162,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 7,
+        "github": 6,
         "social": 0
       },
-      "lastUpdated": "2026-12-03T09:47:27.688Z"
+      "lastUpdated": "2026-12-04T16:38:16.426Z"
     },
     {
       "id": "dev-tools",
@@ -222,7 +221,7 @@
         "github": 5,
         "social": 0
       },
-      "lastUpdated": "2026-12-03T09:47:27.688Z"
+      "lastUpdated": "2026-12-04T16:38:16.426Z"
     },
     {
       "id": "social-consumer",
@@ -251,7 +250,7 @@
         "github": 1,
         "social": 0
       },
-      "lastUpdated": "2026-12-03T09:47:27.688Z"
+      "lastUpdated": "2026-12-04T16:38:16.426Z"
     },
     {
       "id": "gaming-nft",
@@ -277,7 +276,7 @@
         "github": 0,
         "social": 0
       },
-      "lastUpdated": "2026-12-03T09:47:27.688Z"
+      "lastUpdated": "2026-12-04T16:38:16.426Z"
     }
   ]
 }
