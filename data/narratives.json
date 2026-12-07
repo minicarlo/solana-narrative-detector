@@ -1,58 +1,59 @@
 {
-  "timestamp": "2026-12-06T16:47:43.674Z",
+  "timestamp": "2026-12-07T21:22:27.198Z",
   "narratives": [
     {
-      "id": "ai-crypto",
-      "name": "AI x Crypto",
-      "description": "Artificial intelligence meets blockchain",
+      "id": "defi-innovation",
+      "name": "DeFi Innovation",
+      "description": "Decentralized finance protocols and innovations",
       "confidence": 1,
       "trendingKeywords": [
-        "agent",
-        "bot",
-        "inference",
-        "autonomous"
+        "perp",
+        "dex",
+        "liquidity",
+        "swap",
+        "vault"
       ],
       "topProjects": [
         {
-          "name": "hummingbot",
+          "name": "squid-sdk",
           "description": "",
-          "url": "https://github.com/hummingbot/hummingbot",
+          "url": "https://github.com/subsquid/squid-sdk",
           "source": "github"
         },
         {
-          "name": "OctoBot",
+          "name": "erpc",
           "description": "",
-          "url": "https://github.com/Drakkar-Software/OctoBot",
+          "url": "https://github.com/erpc/erpc",
           "source": "github"
         },
         {
-          "name": "verifiable-ai-receipts",
-          "description": "",
-          "source": "github"
-        },
-        {
-          "name": "coingecko-longtail-agent",
+          "name": "solana-daily-brief",
           "description": "",
           "source": "github"
         },
         {
-          "name": "x402-protocol-ai-agent",
+          "name": "preswapcheck",
+          "description": "",
+          "source": "github"
+        },
+        {
+          "name": "poolbacktest",
           "description": "",
           "source": "github"
         }
       ],
       "projectIdeas": [
-        "Create an AI-powered trading assistant with on-chain execution",
-        "Build a decentralized model marketplace for AI agents",
-        "Develop an autonomous agent for DeFi yield optimization",
-        "Create an AI content moderator for DAO governance"
+        "Build a yield aggregator that auto-compounds across Solana DeFi protocols",
+        "Create a decentralized lending platform with isolated risk markets",
+        "Develop a perpetual DEX with advanced order types",
+        "Build a liquidity mining analytics dashboard"
       ],
       "dataSources": {
         "helius": 0,
-        "github": 8,
+        "github": 13,
         "social": 0
       },
-      "lastUpdated": "2026-12-06T16:47:43.674Z"
+      "lastUpdated": "2026-12-07T21:22:27.197Z"
     },
     {
       "id": "dev-tools",
@@ -110,32 +111,75 @@
         "github": 6,
         "social": 0
       },
-      "lastUpdated": "2026-12-06T16:47:43.674Z"
+      "lastUpdated": "2026-12-07T21:22:27.198Z"
+    },
+    {
+      "id": "ai-crypto",
+      "name": "AI x Crypto",
+      "description": "Artificial intelligence meets blockchain",
+      "confidence": 0.8,
+      "trendingKeywords": [
+        "agent",
+        "bot"
+      ],
+      "topProjects": [
+        {
+          "name": "hummingbot",
+          "description": "",
+          "url": "https://github.com/hummingbot/hummingbot",
+          "source": "github"
+        },
+        {
+          "name": "OctoBot",
+          "description": "",
+          "url": "https://github.com/Drakkar-Software/OctoBot",
+          "source": "github"
+        },
+        {
+          "name": "flumeperp",
+          "description": "",
+          "source": "github"
+        },
+        {
+          "name": "phaseshift",
+          "description": "",
+          "source": "github"
+        },
+        {
+          "name": "riskpilot",
+          "description": "",
+          "source": "github"
+        }
+      ],
+      "projectIdeas": [
+        "Create an AI-powered trading assistant with on-chain execution",
+        "Build a decentralized model marketplace for AI agents",
+        "Develop an autonomous agent for DeFi yield optimization",
+        "Create an AI content moderator for DAO governance"
+      ],
+      "dataSources": {
+        "helius": 0,
+        "github": 6,
+        "social": 0
+      },
+      "lastUpdated": "2026-12-07T21:22:27.198Z"
     },
     {
       "id": "infrastructure",
       "name": "Infrastructure",
       "description": "Core blockchain infrastructure and tooling",
-      "confidence": 0.76,
+      "confidence": 0.4800000000000001,
       "trendingKeywords": [
         "node",
-        "bridge",
         "validator",
         "indexer",
-        "network",
-        "rollup"
+        "network"
       ],
       "topProjects": [
         {
           "name": "solana-web3.js",
           "description": "",
           "url": "https://github.com/solana-foundation/solana-web3.js",
-          "source": "github"
-        },
-        {
-          "name": "rango-sdk",
-          "description": "",
-          "url": "https://github.com/rango-exchange/rango-sdk",
           "source": "github"
         },
         {
@@ -149,11 +193,6 @@
           "description": "",
           "url": "https://github.com/subsquid/squid-sdk",
           "source": "github"
-        },
-        {
-          "name": "swarm",
-          "description": "",
-          "source": "github"
         }
       ],
       "projectIdeas": [
@@ -164,92 +203,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 5,
+        "github": 3,
         "social": 0
       },
-      "lastUpdated": "2026-12-06T16:47:43.674Z"
-    },
-    {
-      "id": "defi-innovation",
-      "name": "DeFi Innovation",
-      "description": "Decentralized finance protocols and innovations",
-      "confidence": 0.56,
-      "trendingKeywords": [
-        "dex",
-        "swap",
-        "liquidity",
-        "perp"
-      ],
-      "topProjects": [
-        {
-          "name": "rango-sdk",
-          "description": "",
-          "url": "https://github.com/rango-exchange/rango-sdk",
-          "source": "github"
-        },
-        {
-          "name": "squid-sdk",
-          "description": "",
-          "url": "https://github.com/subsquid/squid-sdk",
-          "source": "github"
-        },
-        {
-          "name": "solana-depin-pulse",
-          "description": "",
-          "source": "github"
-        },
-        {
-          "name": "velora",
-          "description": "",
-          "source": "github"
-        }
-      ],
-      "projectIdeas": [
-        "Build a yield aggregator that auto-compounds across Solana DeFi protocols",
-        "Create a decentralized lending platform with isolated risk markets",
-        "Develop a perpetual DEX with advanced order types",
-        "Build a liquidity mining analytics dashboard"
-      ],
-      "dataSources": {
-        "helius": 0,
-        "github": 4,
-        "social": 0
-      },
-      "lastUpdated": "2026-12-06T16:47:43.674Z"
-    },
-    {
-      "id": "gaming-nft",
-      "name": "Gaming & NFT",
-      "description": "Blockchain gaming and NFT ecosystems",
-      "confidence": 0.24,
-      "trendingKeywords": [
-        "virtual",
-        "world"
-      ],
-      "topProjects": [
-        {
-          "name": "kantor-virtual-hana",
-          "description": "",
-          "source": "github"
-        },
-        {
-          "name": "x402-case-study-milo",
-          "description": "",
-          "source": "github"
-        }
-      ],
-      "projectIdeas": [
-        "Create a no-code NFT collection launcher with built-in marketplace",
-        "Build a gaming guild management platform with scholarship tracking",
-        "Develop an on-chain achievement system for games",
-        "Create a metaverse land rental marketplace"
-      ],
-      "dataSources": {
-        "helius": 0,
-        "github": 2,
-        "social": 0
-      },
-      "lastUpdated": "2026-12-06T16:47:43.674Z"
+      "lastUpdated": "2026-12-07T21:22:27.198Z"
     },
     {
       "id": "social-consumer",
@@ -278,7 +235,35 @@
         "github": 1,
         "social": 0
       },
-      "lastUpdated": "2026-12-06T16:47:43.674Z"
+      "lastUpdated": "2026-12-07T21:22:27.198Z"
+    },
+    {
+      "id": "gaming-nft",
+      "name": "Gaming & NFT",
+      "description": "Blockchain gaming and NFT ecosystems",
+      "confidence": 0.12,
+      "trendingKeywords": [
+        "game"
+      ],
+      "topProjects": [
+        {
+          "name": "Roachfun",
+          "description": "",
+          "source": "github"
+        }
+      ],
+      "projectIdeas": [
+        "Create a no-code NFT collection launcher with built-in marketplace",
+        "Build a gaming guild management platform with scholarship tracking",
+        "Develop an on-chain achievement system for games",
+        "Create a metaverse land rental marketplace"
+      ],
+      "dataSources": {
+        "helius": 0,
+        "github": 1,
+        "social": 0
+      },
+      "lastUpdated": "2026-12-07T21:22:27.197Z"
     }
   ]
 }
