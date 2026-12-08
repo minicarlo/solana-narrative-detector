@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T21:22:27.198Z",
+  "timestamp": "2026-12-08T19:59:57.310Z",
   "narratives": [
     {
       "id": "defi-innovation",
@@ -7,11 +7,11 @@
       "description": "Decentralized finance protocols and innovations",
       "confidence": 1,
       "trendingKeywords": [
-        "perp",
+        "vault",
         "dex",
         "liquidity",
-        "swap",
-        "vault"
+        "perp",
+        "swap"
       ],
       "topProjects": [
         {
@@ -27,17 +27,17 @@
           "source": "github"
         },
         {
-          "name": "solana-daily-brief",
+          "name": "shotstack",
           "description": "",
           "source": "github"
         },
         {
-          "name": "preswapcheck",
+          "name": "staysafe-token-check",
           "description": "",
           "source": "github"
         },
         {
-          "name": "poolbacktest",
+          "name": "markettwin-x",
           "description": "",
           "source": "github"
         }
@@ -50,23 +50,73 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 13,
+        "github": 9,
         "social": 0
       },
-      "lastUpdated": "2026-12-07T21:22:27.197Z"
+      "lastUpdated": "2026-12-08T19:59:57.309Z"
+    },
+    {
+      "id": "ai-crypto",
+      "name": "AI x Crypto",
+      "description": "Artificial intelligence meets blockchain",
+      "confidence": 0.8,
+      "trendingKeywords": [
+        "agent",
+        "bot"
+      ],
+      "topProjects": [
+        {
+          "name": "hummingbot",
+          "description": "",
+          "url": "https://github.com/hummingbot/hummingbot",
+          "source": "github"
+        },
+        {
+          "name": "OctoBot",
+          "description": "",
+          "url": "https://github.com/Drakkar-Software/OctoBot",
+          "source": "github"
+        },
+        {
+          "name": "why-did-it-move",
+          "description": "",
+          "source": "github"
+        },
+        {
+          "name": "solana-research-formula",
+          "description": "",
+          "source": "github"
+        },
+        {
+          "name": "sol-lowest",
+          "description": "",
+          "source": "github"
+        }
+      ],
+      "projectIdeas": [
+        "Create an AI-powered trading assistant with on-chain execution",
+        "Build a decentralized model marketplace for AI agents",
+        "Develop an autonomous agent for DeFi yield optimization",
+        "Create an AI content moderator for DAO governance"
+      ],
+      "dataSources": {
+        "helius": 0,
+        "github": 6,
+        "social": 0
+      },
+      "lastUpdated": "2026-12-08T19:59:57.310Z"
     },
     {
       "id": "dev-tools",
       "name": "Developer Tools",
       "description": "Tools and infrastructure for developers",
-      "confidence": 0.91898,
+      "confidence": 0.79904,
       "trendingKeywords": [
         "deploy",
         "testing",
         "framework",
         "library",
-        "compile",
-        "build"
+        "compile"
       ],
       "topProjects": [
         {
@@ -108,61 +158,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 6,
+        "github": 5,
         "social": 0
       },
-      "lastUpdated": "2026-12-07T21:22:27.198Z"
-    },
-    {
-      "id": "ai-crypto",
-      "name": "AI x Crypto",
-      "description": "Artificial intelligence meets blockchain",
-      "confidence": 0.8,
-      "trendingKeywords": [
-        "agent",
-        "bot"
-      ],
-      "topProjects": [
-        {
-          "name": "hummingbot",
-          "description": "",
-          "url": "https://github.com/hummingbot/hummingbot",
-          "source": "github"
-        },
-        {
-          "name": "OctoBot",
-          "description": "",
-          "url": "https://github.com/Drakkar-Software/OctoBot",
-          "source": "github"
-        },
-        {
-          "name": "flumeperp",
-          "description": "",
-          "source": "github"
-        },
-        {
-          "name": "phaseshift",
-          "description": "",
-          "source": "github"
-        },
-        {
-          "name": "riskpilot",
-          "description": "",
-          "source": "github"
-        }
-      ],
-      "projectIdeas": [
-        "Create an AI-powered trading assistant with on-chain execution",
-        "Build a decentralized model marketplace for AI agents",
-        "Develop an autonomous agent for DeFi yield optimization",
-        "Create an AI content moderator for DAO governance"
-      ],
-      "dataSources": {
-        "helius": 0,
-        "github": 6,
-        "social": 0
-      },
-      "lastUpdated": "2026-12-07T21:22:27.198Z"
+      "lastUpdated": "2026-12-08T19:59:57.310Z"
     },
     {
       "id": "infrastructure",
@@ -206,7 +205,7 @@
         "github": 3,
         "social": 0
       },
-      "lastUpdated": "2026-12-07T21:22:27.198Z"
+      "lastUpdated": "2026-12-08T19:59:57.310Z"
     },
     {
       "id": "social-consumer",
@@ -235,23 +234,21 @@
         "github": 1,
         "social": 0
       },
-      "lastUpdated": "2026-12-07T21:22:27.198Z"
+      "lastUpdated": "2026-12-08T19:59:57.310Z"
     },
     {
       "id": "gaming-nft",
       "name": "Gaming & NFT",
       "description": "Blockchain gaming and NFT ecosystems",
-      "confidence": 0.12,
+      "confidence": 0.1,
       "trendingKeywords": [
-        "game"
+        "game",
+        "gaming",
+        "NFT",
+        "metaverse",
+        "play-to-earn"
       ],
-      "topProjects": [
-        {
-          "name": "Roachfun",
-          "description": "",
-          "source": "github"
-        }
-      ],
+      "topProjects": [],
       "projectIdeas": [
         "Create a no-code NFT collection launcher with built-in marketplace",
         "Build a gaming guild management platform with scholarship tracking",
@@ -260,10 +257,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 1,
+        "github": 0,
         "social": 0
       },
-      "lastUpdated": "2026-12-07T21:22:27.197Z"
+      "lastUpdated": "2026-12-08T19:59:57.309Z"
     }
   ]
 }
