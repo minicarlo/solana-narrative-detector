@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T19:59:57.310Z",
+  "timestamp": "2026-12-09T23:03:18.486Z",
   "narratives": [
     {
       "id": "defi-innovation",
@@ -7,13 +7,18 @@
       "description": "Decentralized finance protocols and innovations",
       "confidence": 1,
       "trendingKeywords": [
-        "vault",
         "dex",
+        "swap",
         "liquidity",
-        "perp",
-        "swap"
+        "perp"
       ],
       "topProjects": [
+        {
+          "name": "solana-swap-api",
+          "description": "",
+          "url": "https://github.com/vybenetwork/solana-swap-api",
+          "source": "github"
+        },
         {
           "name": "squid-sdk",
           "description": "",
@@ -21,23 +26,18 @@
           "source": "github"
         },
         {
-          "name": "erpc",
+          "name": "pumpfun-bonkfun-bot",
           "description": "",
-          "url": "https://github.com/erpc/erpc",
+          "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
           "source": "github"
         },
         {
-          "name": "shotstack",
-          "description": "",
-          "source": "github"
-        },
-        {
-          "name": "staysafe-token-check",
+          "name": "solsafe",
           "description": "",
           "source": "github"
         },
         {
-          "name": "markettwin-x",
+          "name": "solana-token-radar",
           "description": "",
           "source": "github"
         }
@@ -50,19 +50,19 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 9,
+        "github": 8,
         "social": 0
       },
-      "lastUpdated": "2026-12-08T19:59:57.309Z"
+      "lastUpdated": "2026-12-09T23:03:18.486Z"
     },
     {
       "id": "ai-crypto",
       "name": "AI x Crypto",
       "description": "Artificial intelligence meets blockchain",
-      "confidence": 0.8,
+      "confidence": 1,
       "trendingKeywords": [
-        "agent",
-        "bot"
+        "bot",
+        "agent"
       ],
       "topProjects": [
         {
@@ -78,17 +78,19 @@
           "source": "github"
         },
         {
-          "name": "why-did-it-move",
+          "name": "solana-swap-api",
           "description": "",
+          "url": "https://github.com/vybenetwork/solana-swap-api",
           "source": "github"
         },
         {
-          "name": "solana-research-formula",
+          "name": "pumpfun-bonkfun-bot",
           "description": "",
+          "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
           "source": "github"
         },
         {
-          "name": "sol-lowest",
+          "name": "check",
           "description": "",
           "source": "github"
         }
@@ -101,22 +103,23 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 6,
+        "github": 8,
         "social": 0
       },
-      "lastUpdated": "2026-12-08T19:59:57.310Z"
+      "lastUpdated": "2026-12-09T23:03:18.486Z"
     },
     {
       "id": "dev-tools",
       "name": "Developer Tools",
       "description": "Tools and infrastructure for developers",
-      "confidence": 0.79904,
+      "confidence": 0.91898,
       "trendingKeywords": [
         "deploy",
         "testing",
         "framework",
         "library",
-        "compile"
+        "compile",
+        "build"
       ],
       "topProjects": [
         {
@@ -158,16 +161,16 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 5,
+        "github": 6,
         "social": 0
       },
-      "lastUpdated": "2026-12-08T19:59:57.310Z"
+      "lastUpdated": "2026-12-09T23:03:18.486Z"
     },
     {
       "id": "infrastructure",
       "name": "Infrastructure",
       "description": "Core blockchain infrastructure and tooling",
-      "confidence": 0.4800000000000001,
+      "confidence": 0.64,
       "trendingKeywords": [
         "node",
         "validator",
@@ -192,6 +195,12 @@
           "description": "",
           "url": "https://github.com/subsquid/squid-sdk",
           "source": "github"
+        },
+        {
+          "name": "pumpfun-bonkfun-bot",
+          "description": "",
+          "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
+          "source": "github"
         }
       ],
       "projectIdeas": [
@@ -202,24 +211,30 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 3,
+        "github": 4,
         "social": 0
       },
-      "lastUpdated": "2026-12-08T19:59:57.310Z"
+      "lastUpdated": "2026-12-09T23:03:18.486Z"
     },
     {
       "id": "social-consumer",
       "name": "Social & Consumer",
       "description": "Social platforms and consumer applications",
-      "confidence": 0.16,
+      "confidence": 0.27999999999999997,
       "trendingKeywords": [
-        "community"
+        "community",
+        "fan"
       ],
       "topProjects": [
         {
           "name": "app-monorepo",
           "description": "",
           "url": "https://github.com/OneKeyHQ/app-monorepo",
+          "source": "github"
+        },
+        {
+          "name": "anti-bet",
+          "description": "",
           "source": "github"
         }
       ],
@@ -231,10 +246,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 1,
+        "github": 2,
         "social": 0
       },
-      "lastUpdated": "2026-12-08T19:59:57.310Z"
+      "lastUpdated": "2026-12-09T23:03:18.486Z"
     },
     {
       "id": "gaming-nft",
@@ -260,7 +275,7 @@
         "github": 0,
         "social": 0
       },
-      "lastUpdated": "2026-12-08T19:59:57.309Z"
+      "lastUpdated": "2026-12-09T23:03:18.486Z"
     }
   ]
 }
