@@ -1,60 +1,6 @@
 {
-  "timestamp": "2026-12-09T23:03:18.486Z",
+  "timestamp": "2026-12-11T01:02:37.250Z",
   "narratives": [
-    {
-      "id": "defi-innovation",
-      "name": "DeFi Innovation",
-      "description": "Decentralized finance protocols and innovations",
-      "confidence": 1,
-      "trendingKeywords": [
-        "dex",
-        "swap",
-        "liquidity",
-        "perp"
-      ],
-      "topProjects": [
-        {
-          "name": "solana-swap-api",
-          "description": "",
-          "url": "https://github.com/vybenetwork/solana-swap-api",
-          "source": "github"
-        },
-        {
-          "name": "squid-sdk",
-          "description": "",
-          "url": "https://github.com/subsquid/squid-sdk",
-          "source": "github"
-        },
-        {
-          "name": "pumpfun-bonkfun-bot",
-          "description": "",
-          "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
-          "source": "github"
-        },
-        {
-          "name": "solsafe",
-          "description": "",
-          "source": "github"
-        },
-        {
-          "name": "solana-token-radar",
-          "description": "",
-          "source": "github"
-        }
-      ],
-      "projectIdeas": [
-        "Build a yield aggregator that auto-compounds across Solana DeFi protocols",
-        "Create a decentralized lending platform with isolated risk markets",
-        "Develop a perpetual DEX with advanced order types",
-        "Build a liquidity mining analytics dashboard"
-      ],
-      "dataSources": {
-        "helius": 0,
-        "github": 8,
-        "social": 0
-      },
-      "lastUpdated": "2026-12-09T23:03:18.486Z"
-    },
     {
       "id": "ai-crypto",
       "name": "AI x Crypto",
@@ -62,7 +8,9 @@
       "confidence": 1,
       "trendingKeywords": [
         "bot",
-        "agent"
+        "agent",
+        "intelligence",
+        "model"
       ],
       "topProjects": [
         {
@@ -90,7 +38,7 @@
           "source": "github"
         },
         {
-          "name": "check",
+          "name": "token-receipts",
           "description": "",
           "source": "github"
         }
@@ -103,79 +51,75 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 8,
+        "github": 9,
         "social": 0
       },
-      "lastUpdated": "2026-12-09T23:03:18.486Z"
+      "lastUpdated": "2026-12-11T01:02:37.250Z"
     },
     {
-      "id": "dev-tools",
-      "name": "Developer Tools",
-      "description": "Tools and infrastructure for developers",
-      "confidence": 0.91898,
+      "id": "defi-innovation",
+      "name": "DeFi Innovation",
+      "description": "Decentralized finance protocols and innovations",
+      "confidence": 0.9892,
       "trendingKeywords": [
-        "deploy",
-        "testing",
-        "framework",
-        "library",
-        "compile",
-        "build"
+        "dex",
+        "swap",
+        "liquidity"
       ],
       "topProjects": [
         {
-          "name": "hummingbot",
+          "name": "solana-swap-api",
           "description": "",
-          "url": "https://github.com/hummingbot/hummingbot",
+          "url": "https://github.com/vybenetwork/solana-swap-api",
           "source": "github"
         },
         {
-          "name": "anchor",
+          "name": "squid-sdk",
           "description": "",
-          "url": "https://github.com/otter-sec/anchor",
+          "url": "https://github.com/subsquid/squid-sdk",
           "source": "github"
         },
         {
-          "name": "solana-go",
+          "name": "pumpfun-bonkfun-bot",
           "description": "",
-          "url": "https://github.com/solana-foundation/solana-go",
+          "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
           "source": "github"
         },
         {
-          "name": "solang",
+          "name": "erpc",
           "description": "",
-          "url": "https://github.com/hyperledger-solang/solang",
+          "url": "https://github.com/erpc/erpc",
           "source": "github"
         },
         {
-          "name": "solana-playground",
+          "name": "solsafe",
           "description": "",
-          "url": "https://github.com/solana-playground/solana-playground",
           "source": "github"
         }
       ],
       "projectIdeas": [
-        "Create a Solana program testing framework with auto-generated tests",
-        "Build a no-code contract deployment platform",
-        "Develop a real-time program monitoring and alerting tool",
-        "Create an IDE extension for Solana development"
+        "Build a yield aggregator that auto-compounds across Solana DeFi protocols",
+        "Create a decentralized lending platform with isolated risk markets",
+        "Develop a perpetual DEX with advanced order types",
+        "Build a liquidity mining analytics dashboard"
       ],
       "dataSources": {
         "helius": 0,
-        "github": 6,
+        "github": 7,
         "social": 0
       },
-      "lastUpdated": "2026-12-09T23:03:18.486Z"
+      "lastUpdated": "2026-12-11T01:02:37.250Z"
     },
     {
       "id": "infrastructure",
       "name": "Infrastructure",
       "description": "Core blockchain infrastructure and tooling",
-      "confidence": 0.64,
+      "confidence": 0.76,
       "trendingKeywords": [
         "node",
+        "network",
         "validator",
-        "indexer",
-        "network"
+        "indexer"
       ],
       "topProjects": [
         {
@@ -201,6 +145,11 @@
           "description": "",
           "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
           "source": "github"
+        },
+        {
+          "name": "ai-crypto-wallet-finder",
+          "description": "",
+          "source": "github"
         }
       ],
       "projectIdeas": [
@@ -211,30 +160,67 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 4,
+        "github": 5,
         "social": 0
       },
-      "lastUpdated": "2026-12-09T23:03:18.486Z"
+      "lastUpdated": "2026-12-11T01:02:37.250Z"
+    },
+    {
+      "id": "dev-tools",
+      "name": "Developer Tools",
+      "description": "Tools and infrastructure for developers",
+      "confidence": 0.47892,
+      "trendingKeywords": [
+        "deploy",
+        "testing",
+        "framework"
+      ],
+      "topProjects": [
+        {
+          "name": "hummingbot",
+          "description": "",
+          "url": "https://github.com/hummingbot/hummingbot",
+          "source": "github"
+        },
+        {
+          "name": "anchor",
+          "description": "",
+          "url": "https://github.com/otter-sec/anchor",
+          "source": "github"
+        },
+        {
+          "name": "solana-playground",
+          "description": "",
+          "url": "https://github.com/solana-playground/solana-playground",
+          "source": "github"
+        }
+      ],
+      "projectIdeas": [
+        "Create a Solana program testing framework with auto-generated tests",
+        "Build a no-code contract deployment platform",
+        "Develop a real-time program monitoring and alerting tool",
+        "Create an IDE extension for Solana development"
+      ],
+      "dataSources": {
+        "helius": 0,
+        "github": 3,
+        "social": 0
+      },
+      "lastUpdated": "2026-12-11T01:02:37.250Z"
     },
     {
       "id": "social-consumer",
       "name": "Social & Consumer",
       "description": "Social platforms and consumer applications",
-      "confidence": 0.27999999999999997,
+      "confidence": 0.16,
       "trendingKeywords": [
-        "community",
-        "fan"
+        "community"
       ],
       "topProjects": [
         {
           "name": "app-monorepo",
           "description": "",
           "url": "https://github.com/OneKeyHQ/app-monorepo",
-          "source": "github"
-        },
-        {
-          "name": "anti-bet",
-          "description": "",
           "source": "github"
         }
       ],
@@ -246,24 +232,26 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 2,
+        "github": 1,
         "social": 0
       },
-      "lastUpdated": "2026-12-09T23:03:18.486Z"
+      "lastUpdated": "2026-12-11T01:02:37.250Z"
     },
     {
       "id": "gaming-nft",
       "name": "Gaming & NFT",
       "description": "Blockchain gaming and NFT ecosystems",
-      "confidence": 0.1,
+      "confidence": 0.12,
       "trendingKeywords": [
-        "game",
-        "gaming",
-        "NFT",
-        "metaverse",
-        "play-to-earn"
+        "virtual"
       ],
-      "topProjects": [],
+      "topProjects": [
+        {
+          "name": "kantor-virtual-hana",
+          "description": "",
+          "source": "github"
+        }
+      ],
       "projectIdeas": [
         "Create a no-code NFT collection launcher with built-in marketplace",
         "Build a gaming guild management platform with scholarship tracking",
@@ -272,10 +260,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 0,
+        "github": 1,
         "social": 0
       },
-      "lastUpdated": "2026-12-09T23:03:18.486Z"
+      "lastUpdated": "2026-12-11T01:02:37.250Z"
     }
   ]
 }
