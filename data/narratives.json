@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T01:07:53.198Z",
+  "timestamp": "2026-12-12T23:40:23.319Z",
   "narratives": [
     {
       "id": "defi-innovation",
@@ -51,10 +51,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 9,
+        "github": 8,
         "social": 0
       },
-      "lastUpdated": "2026-12-12T01:07:53.198Z"
+      "lastUpdated": "2026-12-12T23:40:23.319Z"
     },
     {
       "id": "ai-crypto",
@@ -64,8 +64,8 @@
       "trendingKeywords": [
         "bot",
         "agent",
-        "autonomous",
-        "intelligence"
+        "intelligence",
+        "autonomous"
       ],
       "topProjects": [
         {
@@ -107,21 +107,21 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 13,
+        "github": 10,
         "social": 0
       },
-      "lastUpdated": "2026-12-12T01:07:53.198Z"
+      "lastUpdated": "2026-12-12T23:40:23.319Z"
     },
     {
       "id": "infrastructure",
       "name": "Infrastructure",
       "description": "Core blockchain infrastructure and tooling",
-      "confidence": 0.64,
+      "confidence": 0.76,
       "trendingKeywords": [
         "node",
+        "network",
         "validator",
-        "indexer",
-        "network"
+        "indexer"
       ],
       "topProjects": [
         {
@@ -147,6 +147,11 @@
           "description": "",
           "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
           "source": "github"
+        },
+        {
+          "name": "scry",
+          "description": "",
+          "source": "github"
         }
       ],
       "projectIdeas": [
@@ -157,19 +162,19 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 4,
+        "github": 5,
         "social": 0
       },
-      "lastUpdated": "2026-12-12T01:07:53.198Z"
+      "lastUpdated": "2026-12-12T23:40:23.319Z"
     },
     {
       "id": "dev-tools",
       "name": "Developer Tools",
       "description": "Tools and infrastructure for developers",
-      "confidence": 0.47897999999999996,
+      "confidence": 0.59898,
       "trendingKeywords": [
-        "deploy",
         "testing",
+        "deploy",
         "framework"
       ],
       "topProjects": [
@@ -190,6 +195,11 @@
           "description": "",
           "url": "https://github.com/solana-playground/solana-playground",
           "source": "github"
+        },
+        {
+          "name": "MizukiV2-Rust",
+          "description": "",
+          "source": "github"
         }
       ],
       "projectIdeas": [
@@ -200,24 +210,35 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 3,
+        "github": 4,
         "social": 0
       },
-      "lastUpdated": "2026-12-12T01:07:53.198Z"
+      "lastUpdated": "2026-12-12T23:40:23.319Z"
     },
     {
       "id": "social-consumer",
       "name": "Social & Consumer",
       "description": "Social platforms and consumer applications",
-      "confidence": 0.16,
+      "confidence": 0.4,
       "trendingKeywords": [
-        "community"
+        "community",
+        "social"
       ],
       "topProjects": [
         {
           "name": "app-monorepo",
           "description": "",
           "url": "https://github.com/OneKeyHQ/app-monorepo",
+          "source": "github"
+        },
+        {
+          "name": "pqtlsn-explorer",
+          "description": "",
+          "source": "github"
+        },
+        {
+          "name": "lede",
+          "description": "",
           "source": "github"
         }
       ],
@@ -229,10 +250,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 1,
+        "github": 3,
         "social": 0
       },
-      "lastUpdated": "2026-12-12T01:07:53.198Z"
+      "lastUpdated": "2026-12-12T23:40:23.319Z"
     },
     {
       "id": "gaming-nft",
@@ -258,7 +279,7 @@
         "github": 0,
         "social": 0
       },
-      "lastUpdated": "2026-12-12T01:07:53.198Z"
+      "lastUpdated": "2026-12-12T23:40:23.319Z"
     }
   ]
 }
