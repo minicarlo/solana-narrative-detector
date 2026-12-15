@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T23:28:18.339Z",
+  "timestamp": "2026-12-15T04:26:42.946Z",
   "narratives": [
     {
       "id": "defi-innovation",
@@ -8,8 +8,7 @@
       "confidence": 1,
       "trendingKeywords": [
         "swap",
-        "dex",
-        "liquidity"
+        "dex"
       ],
       "topProjects": [
         {
@@ -51,10 +50,67 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 12,
+        "github": 8,
         "social": 0
       },
-      "lastUpdated": "2026-12-13T23:28:18.339Z"
+      "lastUpdated": "2026-12-15T04:26:42.945Z"
+    },
+    {
+      "id": "infrastructure",
+      "name": "Infrastructure",
+      "description": "Core blockchain infrastructure and tooling",
+      "confidence": 1,
+      "trendingKeywords": [
+        "node",
+        "bridge",
+        "network",
+        "validator",
+        "indexer"
+      ],
+      "topProjects": [
+        {
+          "name": "solana-web3.js",
+          "description": "",
+          "url": "https://github.com/solana-foundation/solana-web3.js",
+          "source": "github"
+        },
+        {
+          "name": "rango-sdk",
+          "description": "",
+          "url": "https://github.com/rango-exchange/rango-sdk",
+          "source": "github"
+        },
+        {
+          "name": "firedancer",
+          "description": "",
+          "url": "https://github.com/firedancer-io/firedancer",
+          "source": "github"
+        },
+        {
+          "name": "squid-sdk",
+          "description": "",
+          "url": "https://github.com/subsquid/squid-sdk",
+          "source": "github"
+        },
+        {
+          "name": "rango-client",
+          "description": "",
+          "url": "https://github.com/rango-exchange/rango-client",
+          "source": "github"
+        }
+      ],
+      "projectIdeas": [
+        "Build a decentralized RPC load balancer for Solana",
+        "Create a validator performance monitoring dashboard",
+        "Develop a bridge aggregator for cross-chain transfers",
+        "Build an oracle comparison and aggregation service"
+      ],
+      "dataSources": {
+        "helius": 0,
+        "github": 8,
+        "social": 0
+      },
+      "lastUpdated": "2026-12-15T04:26:42.946Z"
     },
     {
       "id": "ai-crypto",
@@ -62,9 +118,8 @@
       "description": "Artificial intelligence meets blockchain",
       "confidence": 1,
       "trendingKeywords": [
-        "bot",
         "agent",
-        "intelligence",
+        "bot",
         "autonomous"
       ],
       "topProjects": [
@@ -107,23 +162,22 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 11,
+        "github": 8,
         "social": 0
       },
-      "lastUpdated": "2026-12-13T23:28:18.339Z"
+      "lastUpdated": "2026-12-15T04:26:42.946Z"
     },
     {
       "id": "dev-tools",
       "name": "Developer Tools",
       "description": "Tools and infrastructure for developers",
-      "confidence": 1,
+      "confidence": 0.79898,
       "trendingKeywords": [
         "deploy",
-        "compile",
         "testing",
         "framework",
-        "library",
-        "build"
+        "compile",
+        "library"
       ],
       "topProjects": [
         {
@@ -165,76 +219,19 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 7,
+        "github": 5,
         "social": 0
       },
-      "lastUpdated": "2026-12-13T23:28:18.339Z"
-    },
-    {
-      "id": "infrastructure",
-      "name": "Infrastructure",
-      "description": "Core blockchain infrastructure and tooling",
-      "confidence": 0.96,
-      "trendingKeywords": [
-        "node",
-        "bridge",
-        "validator",
-        "indexer",
-        "network"
-      ],
-      "topProjects": [
-        {
-          "name": "solana-web3.js",
-          "description": "",
-          "url": "https://github.com/solana-foundation/solana-web3.js",
-          "source": "github"
-        },
-        {
-          "name": "rango-sdk",
-          "description": "",
-          "url": "https://github.com/rango-exchange/rango-sdk",
-          "source": "github"
-        },
-        {
-          "name": "firedancer",
-          "description": "",
-          "url": "https://github.com/firedancer-io/firedancer",
-          "source": "github"
-        },
-        {
-          "name": "squid-sdk",
-          "description": "",
-          "url": "https://github.com/subsquid/squid-sdk",
-          "source": "github"
-        },
-        {
-          "name": "rango-client",
-          "description": "",
-          "url": "https://github.com/rango-exchange/rango-client",
-          "source": "github"
-        }
-      ],
-      "projectIdeas": [
-        "Build a decentralized RPC load balancer for Solana",
-        "Create a validator performance monitoring dashboard",
-        "Develop a bridge aggregator for cross-chain transfers",
-        "Build an oracle comparison and aggregation service"
-      ],
-      "dataSources": {
-        "helius": 0,
-        "github": 6,
-        "social": 0
-      },
-      "lastUpdated": "2026-12-13T23:28:18.339Z"
+      "lastUpdated": "2026-12-15T04:26:42.946Z"
     },
     {
       "id": "social-consumer",
       "name": "Social & Consumer",
       "description": "Social platforms and consumer applications",
-      "confidence": 0.4,
+      "confidence": 0.27999999999999997,
       "trendingKeywords": [
         "community",
-        "creator"
+        "fan"
       ],
       "topProjects": [
         {
@@ -244,12 +241,7 @@
           "source": "github"
         },
         {
-          "name": "solana-foundation-community",
-          "description": "",
-          "source": "github"
-        },
-        {
-          "name": "exit-sentinel",
+          "name": "ekor",
           "description": "",
           "source": "github"
         }
@@ -262,10 +254,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 3,
+        "github": 2,
         "social": 0
       },
-      "lastUpdated": "2026-12-13T23:28:18.339Z"
+      "lastUpdated": "2026-12-15T04:26:42.946Z"
     },
     {
       "id": "gaming-nft",
@@ -277,7 +269,7 @@
       ],
       "topProjects": [
         {
-          "name": "vynt",
+          "name": "unchart",
           "description": "",
           "source": "github"
         }
@@ -293,7 +285,7 @@
         "github": 1,
         "social": 0
       },
-      "lastUpdated": "2026-12-13T23:28:18.339Z"
+      "lastUpdated": "2026-12-15T04:26:42.946Z"
     }
   ]
 }
