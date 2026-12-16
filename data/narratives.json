@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T04:26:42.946Z",
+  "timestamp": "2026-12-16T03:26:21.422Z",
   "narratives": [
     {
       "id": "defi-innovation",
@@ -50,10 +50,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 8,
+        "github": 7,
         "social": 0
       },
-      "lastUpdated": "2026-12-15T04:26:42.945Z"
+      "lastUpdated": "2026-12-16T03:26:21.422Z"
     },
     {
       "id": "infrastructure",
@@ -63,9 +63,10 @@
       "trendingKeywords": [
         "node",
         "bridge",
-        "network",
         "validator",
-        "indexer"
+        "indexer",
+        "network",
+        "oracle"
       ],
       "topProjects": [
         {
@@ -107,10 +108,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 8,
+        "github": 7,
         "social": 0
       },
-      "lastUpdated": "2026-12-15T04:26:42.946Z"
+      "lastUpdated": "2026-12-16T03:26:21.422Z"
     },
     {
       "id": "ai-crypto",
@@ -118,17 +119,11 @@
       "description": "Artificial intelligence meets blockchain",
       "confidence": 1,
       "trendingKeywords": [
-        "agent",
         "bot",
+        "agent",
         "autonomous"
       ],
       "topProjects": [
-        {
-          "name": "hummingbot",
-          "description": "",
-          "url": "https://github.com/hummingbot/hummingbot",
-          "source": "github"
-        },
         {
           "name": "OctoBot",
           "description": "",
@@ -152,6 +147,11 @@
           "description": "",
           "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
           "source": "github"
+        },
+        {
+          "name": "kestrel-solana-hourly2-dec16",
+          "description": "",
+          "source": "github"
         }
       ],
       "projectIdeas": [
@@ -162,30 +162,23 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 8,
+        "github": 11,
         "social": 0
       },
-      "lastUpdated": "2026-12-15T04:26:42.946Z"
+      "lastUpdated": "2026-12-16T03:26:21.422Z"
     },
     {
       "id": "dev-tools",
       "name": "Developer Tools",
       "description": "Tools and infrastructure for developers",
-      "confidence": 0.79898,
+      "confidence": 0.6389800000000001,
       "trendingKeywords": [
-        "deploy",
-        "testing",
         "framework",
         "compile",
-        "library"
+        "library",
+        "deploy"
       ],
       "topProjects": [
-        {
-          "name": "hummingbot",
-          "description": "",
-          "url": "https://github.com/hummingbot/hummingbot",
-          "source": "github"
-        },
         {
           "name": "anchor",
           "description": "",
@@ -219,30 +212,24 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 5,
+        "github": 4,
         "social": 0
       },
-      "lastUpdated": "2026-12-15T04:26:42.946Z"
+      "lastUpdated": "2026-12-16T03:26:21.422Z"
     },
     {
       "id": "social-consumer",
       "name": "Social & Consumer",
       "description": "Social platforms and consumer applications",
-      "confidence": 0.27999999999999997,
+      "confidence": 0.16,
       "trendingKeywords": [
-        "community",
-        "fan"
+        "community"
       ],
       "topProjects": [
         {
           "name": "app-monorepo",
           "description": "",
           "url": "https://github.com/OneKeyHQ/app-monorepo",
-          "source": "github"
-        },
-        {
-          "name": "ekor",
-          "description": "",
           "source": "github"
         }
       ],
@@ -254,26 +241,24 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 2,
+        "github": 1,
         "social": 0
       },
-      "lastUpdated": "2026-12-15T04:26:42.946Z"
+      "lastUpdated": "2026-12-16T03:26:21.422Z"
     },
     {
       "id": "gaming-nft",
       "name": "Gaming & NFT",
       "description": "Blockchain gaming and NFT ecosystems",
-      "confidence": 0.12,
+      "confidence": 0.1,
       "trendingKeywords": [
-        "world"
+        "game",
+        "gaming",
+        "NFT",
+        "metaverse",
+        "play-to-earn"
       ],
-      "topProjects": [
-        {
-          "name": "unchart",
-          "description": "",
-          "source": "github"
-        }
-      ],
+      "topProjects": [],
       "projectIdeas": [
         "Create a no-code NFT collection launcher with built-in marketplace",
         "Build a gaming guild management platform with scholarship tracking",
@@ -282,10 +267,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 1,
+        "github": 0,
         "social": 0
       },
-      "lastUpdated": "2026-12-15T04:26:42.946Z"
+      "lastUpdated": "2026-12-16T03:26:21.422Z"
     }
   ]
 }
