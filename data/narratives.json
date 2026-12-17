@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T18:38:04.416Z",
+  "timestamp": "2026-12-17T14:51:00.167Z",
   "narratives": [
     {
       "id": "defi-innovation",
@@ -9,7 +9,7 @@
       "trendingKeywords": [
         "swap",
         "dex",
-        "vault"
+        "liquidity"
       ],
       "topProjects": [
         {
@@ -51,76 +51,23 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 10,
+        "github": 7,
         "social": 0
       },
-      "lastUpdated": "2026-12-16T18:38:04.416Z"
-    },
-    {
-      "id": "ai-crypto",
-      "name": "AI x Crypto",
-      "description": "Artificial intelligence meets blockchain",
-      "confidence": 1,
-      "trendingKeywords": [
-        "agent",
-        "bot",
-        "autonomous"
-      ],
-      "topProjects": [
-        {
-          "name": "OctoBot",
-          "description": "",
-          "url": "https://github.com/Drakkar-Software/OctoBot",
-          "source": "github"
-        },
-        {
-          "name": "solana-swap-api",
-          "description": "",
-          "url": "https://github.com/vybenetwork/solana-swap-api",
-          "source": "github"
-        },
-        {
-          "name": "CloddsBot",
-          "description": "",
-          "url": "https://github.com/alsk1992/CloddsBot",
-          "source": "github"
-        },
-        {
-          "name": "pumpfun-bonkfun-bot",
-          "description": "",
-          "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
-          "source": "github"
-        },
-        {
-          "name": "polar-night-sol",
-          "description": "",
-          "source": "github"
-        }
-      ],
-      "projectIdeas": [
-        "Create an AI-powered trading assistant with on-chain execution",
-        "Build a decentralized model marketplace for AI agents",
-        "Develop an autonomous agent for DeFi yield optimization",
-        "Create an AI content moderator for DAO governance"
-      ],
-      "dataSources": {
-        "helius": 0,
-        "github": 13,
-        "social": 0
-      },
-      "lastUpdated": "2026-12-16T18:38:04.416Z"
+      "lastUpdated": "2026-12-17T14:51:00.167Z"
     },
     {
       "id": "infrastructure",
       "name": "Infrastructure",
       "description": "Core blockchain infrastructure and tooling",
-      "confidence": 0.96,
+      "confidence": 1,
       "trendingKeywords": [
         "node",
         "bridge",
         "validator",
         "indexer",
-        "network"
+        "network",
+        "rollup"
       ],
       "topProjects": [
         {
@@ -162,29 +109,76 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 6,
+        "github": 8,
         "social": 0
       },
-      "lastUpdated": "2026-12-16T18:38:04.416Z"
+      "lastUpdated": "2026-12-17T14:51:00.167Z"
+    },
+    {
+      "id": "ai-crypto",
+      "name": "AI x Crypto",
+      "description": "Artificial intelligence meets blockchain",
+      "confidence": 1,
+      "trendingKeywords": [
+        "agent",
+        "bot",
+        "autonomous"
+      ],
+      "topProjects": [
+        {
+          "name": "OctoBot",
+          "description": "",
+          "url": "https://github.com/Drakkar-Software/OctoBot",
+          "source": "github"
+        },
+        {
+          "name": "solana-swap-api",
+          "description": "",
+          "url": "https://github.com/vybenetwork/solana-swap-api",
+          "source": "github"
+        },
+        {
+          "name": "CloddsBot",
+          "description": "",
+          "url": "https://github.com/alsk1992/CloddsBot",
+          "source": "github"
+        },
+        {
+          "name": "pumpfun-bonkfun-bot",
+          "description": "",
+          "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
+          "source": "github"
+        },
+        {
+          "name": "analyzer-agent-api",
+          "description": "",
+          "source": "github"
+        }
+      ],
+      "projectIdeas": [
+        "Create an AI-powered trading assistant with on-chain execution",
+        "Build a decentralized model marketplace for AI agents",
+        "Develop an autonomous agent for DeFi yield optimization",
+        "Create an AI content moderator for DAO governance"
+      ],
+      "dataSources": {
+        "helius": 0,
+        "github": 12,
+        "social": 0
+      },
+      "lastUpdated": "2026-12-17T14:51:00.167Z"
     },
     {
       "id": "dev-tools",
       "name": "Developer Tools",
       "description": "Tools and infrastructure for developers",
-      "confidence": 0.79898,
+      "confidence": 0.63904,
       "trendingKeywords": [
         "library",
-        "framework",
         "compile",
         "deploy"
       ],
       "topProjects": [
-        {
-          "name": "anchor",
-          "description": "",
-          "url": "https://github.com/otter-sec/anchor",
-          "source": "github"
-        },
         {
           "name": "solana-go",
           "description": "",
@@ -218,19 +212,18 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 5,
+        "github": 4,
         "social": 0
       },
-      "lastUpdated": "2026-12-16T18:38:04.416Z"
+      "lastUpdated": "2026-12-17T14:51:00.167Z"
     },
     {
       "id": "social-consumer",
       "name": "Social & Consumer",
       "description": "Social platforms and consumer applications",
-      "confidence": 0.4,
+      "confidence": 0.27999999999999997,
       "trendingKeywords": [
-        "community",
-        "social"
+        "community"
       ],
       "topProjects": [
         {
@@ -240,12 +233,7 @@
           "source": "github"
         },
         {
-          "name": "lede",
-          "description": "",
-          "source": "github"
-        },
-        {
-          "name": "Lantern",
+          "name": "stalkchain-integrations",
           "description": "",
           "source": "github"
         }
@@ -258,24 +246,26 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 3,
+        "github": 2,
         "social": 0
       },
-      "lastUpdated": "2026-12-16T18:38:04.416Z"
+      "lastUpdated": "2026-12-17T14:51:00.167Z"
     },
     {
       "id": "gaming-nft",
       "name": "Gaming & NFT",
       "description": "Blockchain gaming and NFT ecosystems",
-      "confidence": 0.1,
+      "confidence": 0.12,
       "trendingKeywords": [
-        "game",
-        "gaming",
-        "NFT",
-        "metaverse",
-        "play-to-earn"
+        "collectible"
       ],
-      "topProjects": [],
+      "topProjects": [
+        {
+          "name": "candle-clash",
+          "description": "",
+          "source": "github"
+        }
+      ],
       "projectIdeas": [
         "Create a no-code NFT collection launcher with built-in marketplace",
         "Build a gaming guild management platform with scholarship tracking",
@@ -284,10 +274,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 0,
+        "github": 1,
         "social": 0
       },
-      "lastUpdated": "2026-12-16T18:38:04.416Z"
+      "lastUpdated": "2026-12-17T14:51:00.167Z"
     }
   ]
 }
