@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T13:49:52.209Z",
+  "timestamp": "2026-12-20T14:03:12.431Z",
   "narratives": [
     {
       "id": "defi-innovation",
@@ -9,7 +9,9 @@
       "trendingKeywords": [
         "swap",
         "dex",
-        "vault"
+        "yield",
+        "vault",
+        "perp"
       ],
       "topProjects": [
         {
@@ -37,9 +39,8 @@
           "source": "github"
         },
         {
-          "name": "pumpfun-bonkfun-bot",
+          "name": "atomicrune",
           "description": "",
-          "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
           "source": "github"
         }
       ],
@@ -51,10 +52,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 8,
+        "github": 9,
         "social": 0
       },
-      "lastUpdated": "2026-12-19T13:49:52.209Z"
+      "lastUpdated": "2026-12-20T14:03:12.431Z"
     },
     {
       "id": "infrastructure",
@@ -65,8 +66,9 @@
         "node",
         "bridge",
         "indexer",
+        "validator",
         "network",
-        "validator"
+        "rollup"
       ],
       "topProjects": [
         {
@@ -108,63 +110,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 9,
+        "github": 10,
         "social": 0
       },
-      "lastUpdated": "2026-12-19T13:49:52.209Z"
-    },
-    {
-      "id": "ai-crypto",
-      "name": "AI x Crypto",
-      "description": "Artificial intelligence meets blockchain",
-      "confidence": 1,
-      "trendingKeywords": [
-        "agent",
-        "bot"
-      ],
-      "topProjects": [
-        {
-          "name": "hummingbot",
-          "description": "",
-          "url": "https://github.com/hummingbot/hummingbot",
-          "source": "github"
-        },
-        {
-          "name": "OctoBot",
-          "description": "",
-          "url": "https://github.com/Drakkar-Software/OctoBot",
-          "source": "github"
-        },
-        {
-          "name": "solana-swap-api",
-          "description": "",
-          "url": "https://github.com/vybenetwork/solana-swap-api",
-          "source": "github"
-        },
-        {
-          "name": "pumpfun-bonkfun-bot",
-          "description": "",
-          "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
-          "source": "github"
-        },
-        {
-          "name": "SolanaRangeSoutBot-",
-          "description": "",
-          "source": "github"
-        }
-      ],
-      "projectIdeas": [
-        "Create an AI-powered trading assistant with on-chain execution",
-        "Build a decentralized model marketplace for AI agents",
-        "Develop an autonomous agent for DeFi yield optimization",
-        "Create an AI content moderator for DAO governance"
-      ],
-      "dataSources": {
-        "helius": 0,
-        "github": 9,
-        "social": 0
-      },
-      "lastUpdated": "2026-12-19T13:49:52.209Z"
+      "lastUpdated": "2026-12-20T14:03:12.431Z"
     },
     {
       "id": "dev-tools",
@@ -172,10 +121,10 @@
       "description": "Tools and infrastructure for developers",
       "confidence": 1,
       "trendingKeywords": [
-        "deploy",
         "library",
-        "compile",
+        "deploy",
         "testing",
+        "compile",
         "build"
       ],
       "topProjects": [
@@ -221,21 +170,85 @@
         "github": 7,
         "social": 0
       },
-      "lastUpdated": "2026-12-19T13:49:52.209Z"
+      "lastUpdated": "2026-12-20T14:03:12.431Z"
+    },
+    {
+      "id": "ai-crypto",
+      "name": "AI x Crypto",
+      "description": "Artificial intelligence meets blockchain",
+      "confidence": 0.96,
+      "trendingKeywords": [
+        "bot",
+        "agent"
+      ],
+      "topProjects": [
+        {
+          "name": "hummingbot",
+          "description": "",
+          "url": "https://github.com/hummingbot/hummingbot",
+          "source": "github"
+        },
+        {
+          "name": "OctoBot",
+          "description": "",
+          "url": "https://github.com/Drakkar-Software/OctoBot",
+          "source": "github"
+        },
+        {
+          "name": "solana-swap-api",
+          "description": "",
+          "url": "https://github.com/vybenetwork/solana-swap-api",
+          "source": "github"
+        },
+        {
+          "name": "u-vinzsenzo-hourly-solana-trading-5475075b",
+          "description": "",
+          "source": "github"
+        },
+        {
+          "name": "raceproof",
+          "description": "",
+          "source": "github"
+        }
+      ],
+      "projectIdeas": [
+        "Create an AI-powered trading assistant with on-chain execution",
+        "Build a decentralized model marketplace for AI agents",
+        "Develop an autonomous agent for DeFi yield optimization",
+        "Create an AI content moderator for DAO governance"
+      ],
+      "dataSources": {
+        "helius": 0,
+        "github": 7,
+        "social": 0
+      },
+      "lastUpdated": "2026-12-20T14:03:12.431Z"
     },
     {
       "id": "social-consumer",
       "name": "Social & Consumer",
       "description": "Social platforms and consumer applications",
-      "confidence": 0.16,
+      "confidence": 0.4,
       "trendingKeywords": [
-        "community"
+        "community",
+        "profile",
+        "vote"
       ],
       "topProjects": [
         {
           "name": "app-monorepo",
           "description": "",
           "url": "https://github.com/OneKeyHQ/app-monorepo",
+          "source": "github"
+        },
+        {
+          "name": ".github",
+          "description": "",
+          "source": "github"
+        },
+        {
+          "name": "rattlevote",
+          "description": "",
           "source": "github"
         }
       ],
@@ -247,24 +260,26 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 1,
+        "github": 3,
         "social": 0
       },
-      "lastUpdated": "2026-12-19T13:49:52.209Z"
+      "lastUpdated": "2026-12-20T14:03:12.431Z"
     },
     {
       "id": "gaming-nft",
       "name": "Gaming & NFT",
       "description": "Blockchain gaming and NFT ecosystems",
-      "confidence": 0.1,
+      "confidence": 0.12,
       "trendingKeywords": [
-        "game",
-        "gaming",
-        "NFT",
-        "metaverse",
-        "play-to-earn"
+        "collectible"
       ],
-      "topProjects": [],
+      "topProjects": [
+        {
+          "name": "candle-clash",
+          "description": "",
+          "source": "github"
+        }
+      ],
       "projectIdeas": [
         "Create a no-code NFT collection launcher with built-in marketplace",
         "Build a gaming guild management platform with scholarship tracking",
@@ -273,10 +288,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 0,
+        "github": 1,
         "social": 0
       },
-      "lastUpdated": "2026-12-19T13:49:52.209Z"
+      "lastUpdated": "2026-12-20T14:03:12.431Z"
     }
   ]
 }
