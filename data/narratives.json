@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-25T15:27:34.534Z",
+  "timestamp": "2026-12-26T14:39:44.212Z",
   "narratives": [
     {
       "id": "ai-crypto",
       "name": "AI x Crypto",
       "description": "Artificial intelligence meets blockchain",
-      "confidence": 0.96,
+      "confidence": 1,
       "trendingKeywords": [
         "bot",
         "agent"
@@ -30,12 +30,12 @@
           "source": "github"
         },
         {
-          "name": "agent-toolbox-mcp",
+          "name": "hourly-solana-paper-1226",
           "description": "",
           "source": "github"
         },
         {
-          "name": "hourly-solana-dec23-pi",
+          "name": "solana-dec25w2-retry1-dec26",
           "description": "",
           "source": "github"
         }
@@ -48,77 +48,23 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 7,
+        "github": 12,
         "social": 0
       },
-      "lastUpdated": "2026-12-25T15:27:34.534Z"
-    },
-    {
-      "id": "infrastructure",
-      "name": "Infrastructure",
-      "description": "Core blockchain infrastructure and tooling",
-      "confidence": 0.9061400000000001,
-      "trendingKeywords": [
-        "node",
-        "validator",
-        "bridge"
-      ],
-      "topProjects": [
-        {
-          "name": "solana-web3.js",
-          "description": "",
-          "url": "https://github.com/solana-foundation/solana-web3.js",
-          "source": "github"
-        },
-        {
-          "name": "firedancer",
-          "description": "",
-          "url": "https://github.com/firedancer-io/firedancer",
-          "source": "github"
-        },
-        {
-          "name": "pumpfun-bonkfun-bot",
-          "description": "",
-          "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
-          "source": "github"
-        },
-        {
-          "name": "rango-client",
-          "description": "",
-          "url": "https://github.com/rango-exchange/rango-client",
-          "source": "github"
-        },
-        {
-          "name": "jito-solana",
-          "description": "",
-          "url": "https://github.com/jito-foundation/jito-solana",
-          "source": "github"
-        }
-      ],
-      "projectIdeas": [
-        "Build a decentralized RPC load balancer for Solana",
-        "Create a validator performance monitoring dashboard",
-        "Develop a bridge aggregator for cross-chain transfers",
-        "Build an oracle comparison and aggregation service"
-      ],
-      "dataSources": {
-        "helius": 0,
-        "github": 6,
-        "social": 0
-      },
-      "lastUpdated": "2026-12-25T15:27:34.534Z"
+      "lastUpdated": "2026-12-26T14:39:44.212Z"
     },
     {
       "id": "dev-tools",
       "name": "Developer Tools",
       "description": "Tools and infrastructure for developers",
-      "confidence": 0.79916,
+      "confidence": 1,
       "trendingKeywords": [
         "deploy",
+        "compile",
+        "library",
         "testing",
         "framework",
-        "compile",
-        "library"
+        "build"
       ],
       "topProjects": [
         {
@@ -140,15 +86,15 @@
           "source": "github"
         },
         {
-          "name": "rango-client",
-          "description": "",
-          "url": "https://github.com/rango-exchange/rango-client",
-          "source": "github"
-        },
-        {
           "name": "solana-playground",
           "description": "",
           "url": "https://github.com/solana-playground/solana-playground",
+          "source": "github"
+        },
+        {
+          "name": "metaplex-program-library",
+          "description": "",
+          "url": "https://github.com/metaplex-foundation/metaplex-program-library",
           "source": "github"
         }
       ],
@@ -160,20 +106,77 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 5,
+        "github": 7,
         "social": 0
       },
-      "lastUpdated": "2026-12-25T15:27:34.534Z"
+      "lastUpdated": "2026-12-26T14:39:44.212Z"
+    },
+    {
+      "id": "infrastructure",
+      "name": "Infrastructure",
+      "description": "Core blockchain infrastructure and tooling",
+      "confidence": 0.86614,
+      "trendingKeywords": [
+        "node",
+        "validator",
+        "network"
+      ],
+      "topProjects": [
+        {
+          "name": "solana-web3.js",
+          "description": "",
+          "url": "https://github.com/solana-foundation/solana-web3.js",
+          "source": "github"
+        },
+        {
+          "name": "firedancer",
+          "description": "",
+          "url": "https://github.com/firedancer-io/firedancer",
+          "source": "github"
+        },
+        {
+          "name": "pumpfun-bonkfun-bot",
+          "description": "",
+          "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
+          "source": "github"
+        },
+        {
+          "name": "jito-solana",
+          "description": "",
+          "url": "https://github.com/jito-foundation/jito-solana",
+          "source": "github"
+        },
+        {
+          "name": "V4Seed",
+          "description": "",
+          "source": "github"
+        }
+      ],
+      "projectIdeas": [
+        "Build a decentralized RPC load balancer for Solana",
+        "Create a validator performance monitoring dashboard",
+        "Develop a bridge aggregator for cross-chain transfers",
+        "Build an oracle comparison and aggregation service"
+      ],
+      "dataSources": {
+        "helius": 0,
+        "github": 6,
+        "social": 0
+      },
+      "lastUpdated": "2026-12-26T14:39:44.212Z"
     },
     {
       "id": "defi-innovation",
       "name": "DeFi Innovation",
       "description": "Decentralized finance protocols and innovations",
-      "confidence": 0.5892000000000001,
+      "confidence": 0.7892,
       "trendingKeywords": [
+        "perp",
         "swap",
         "dex",
-        "perp"
+        "lending",
+        "vault",
+        "borrow"
       ],
       "topProjects": [
         {
@@ -183,19 +186,23 @@
           "source": "github"
         },
         {
-          "name": "rango-client",
-          "description": "",
-          "url": "https://github.com/rango-exchange/rango-client",
-          "source": "github"
-        },
-        {
           "name": "erpc",
           "description": "",
           "url": "https://github.com/erpc/erpc",
           "source": "github"
         },
         {
-          "name": "hopperpay",
+          "name": "zork-starter-lending",
+          "description": "",
+          "source": "github"
+        },
+        {
+          "name": "brainblox-openrelay",
+          "description": "",
+          "source": "github"
+        },
+        {
+          "name": "solana-paper-trading-mcp",
           "description": "",
           "source": "github"
         }
@@ -208,24 +215,30 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 4,
+        "github": 6,
         "social": 0
       },
-      "lastUpdated": "2026-12-25T15:27:34.534Z"
+      "lastUpdated": "2026-12-26T14:39:44.212Z"
     },
     {
       "id": "social-consumer",
       "name": "Social & Consumer",
       "description": "Social platforms and consumer applications",
-      "confidence": 0.16,
+      "confidence": 0.27999999999999997,
       "trendingKeywords": [
-        "community"
+        "community",
+        "profile"
       ],
       "topProjects": [
         {
           "name": "app-monorepo",
           "description": "",
           "url": "https://github.com/OneKeyHQ/app-monorepo",
+          "source": "github"
+        },
+        {
+          "name": "txv2-profiler",
+          "description": "",
           "source": "github"
         }
       ],
@@ -237,10 +250,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 1,
+        "github": 2,
         "social": 0
       },
-      "lastUpdated": "2026-12-25T15:27:34.534Z"
+      "lastUpdated": "2026-12-26T14:39:44.212Z"
     },
     {
       "id": "gaming-nft",
@@ -266,7 +279,7 @@
         "github": 0,
         "social": 0
       },
-      "lastUpdated": "2026-12-25T15:27:34.534Z"
+      "lastUpdated": "2026-12-26T14:39:44.212Z"
     }
   ]
 }
