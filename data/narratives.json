@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-26T14:39:44.212Z",
+  "timestamp": "2026-12-27T15:02:24.271Z",
   "narratives": [
     {
       "id": "ai-crypto",
       "name": "AI x Crypto",
       "description": "Artificial intelligence meets blockchain",
-      "confidence": 1,
+      "confidence": 0.96,
       "trendingKeywords": [
         "bot",
         "agent"
@@ -30,12 +30,12 @@
           "source": "github"
         },
         {
-          "name": "hourly-solana-paper-1226",
+          "name": "u-bryanphan-solana-1h-bar-paper-00ada55c-202612261754",
           "description": "",
           "source": "github"
         },
         {
-          "name": "solana-dec25w2-retry1-dec26",
+          "name": "Solana-bot",
           "description": "",
           "source": "github"
         }
@@ -48,23 +48,22 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 12,
+        "github": 7,
         "social": 0
       },
-      "lastUpdated": "2026-12-26T14:39:44.212Z"
+      "lastUpdated": "2026-12-27T15:02:24.271Z"
     },
     {
       "id": "dev-tools",
       "name": "Developer Tools",
       "description": "Tools and infrastructure for developers",
-      "confidence": 1,
+      "confidence": 0.7779800000000001,
       "trendingKeywords": [
         "deploy",
-        "compile",
-        "library",
         "testing",
         "framework",
-        "build"
+        "compile",
+        "library"
       ],
       "topProjects": [
         {
@@ -106,20 +105,19 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 7,
+        "github": 5,
         "social": 0
       },
-      "lastUpdated": "2026-12-26T14:39:44.212Z"
+      "lastUpdated": "2026-12-27T15:02:24.271Z"
     },
     {
       "id": "infrastructure",
       "name": "Infrastructure",
       "description": "Core blockchain infrastructure and tooling",
-      "confidence": 0.86614,
+      "confidence": 0.6261400000000001,
       "trendingKeywords": [
         "node",
-        "validator",
-        "network"
+        "validator"
       ],
       "topProjects": [
         {
@@ -145,11 +143,6 @@
           "description": "",
           "url": "https://github.com/jito-foundation/jito-solana",
           "source": "github"
-        },
-        {
-          "name": "V4Seed",
-          "description": "",
-          "source": "github"
         }
       ],
       "projectIdeas": [
@@ -160,23 +153,20 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 6,
+        "github": 4,
         "social": 0
       },
-      "lastUpdated": "2026-12-26T14:39:44.212Z"
+      "lastUpdated": "2026-12-27T15:02:24.271Z"
     },
     {
       "id": "defi-innovation",
       "name": "DeFi Innovation",
       "description": "Decentralized finance protocols and innovations",
-      "confidence": 0.7892,
+      "confidence": 0.42919999999999997,
       "trendingKeywords": [
-        "perp",
         "swap",
         "dex",
-        "lending",
-        "vault",
-        "borrow"
+        "liquidity"
       ],
       "topProjects": [
         {
@@ -192,17 +182,7 @@
           "source": "github"
         },
         {
-          "name": "zork-starter-lending",
-          "description": "",
-          "source": "github"
-        },
-        {
-          "name": "brainblox-openrelay",
-          "description": "",
-          "source": "github"
-        },
-        {
-          "name": "solana-paper-trading-mcp",
+          "name": "daos-fun-redeem",
           "description": "",
           "source": "github"
         }
@@ -215,10 +195,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 6,
+        "github": 3,
         "social": 0
       },
-      "lastUpdated": "2026-12-26T14:39:44.212Z"
+      "lastUpdated": "2026-12-27T15:02:24.271Z"
     },
     {
       "id": "social-consumer",
@@ -227,7 +207,7 @@
       "confidence": 0.27999999999999997,
       "trendingKeywords": [
         "community",
-        "profile"
+        "governance"
       ],
       "topProjects": [
         {
@@ -237,7 +217,7 @@
           "source": "github"
         },
         {
-          "name": "txv2-profiler",
+          "name": "percolator-meta-lean",
           "description": "",
           "source": "github"
         }
@@ -253,7 +233,7 @@
         "github": 2,
         "social": 0
       },
-      "lastUpdated": "2026-12-26T14:39:44.212Z"
+      "lastUpdated": "2026-12-27T15:02:24.271Z"
     },
     {
       "id": "gaming-nft",
@@ -279,7 +259,7 @@
         "github": 0,
         "social": 0
       },
-      "lastUpdated": "2026-12-26T14:39:44.212Z"
+      "lastUpdated": "2026-12-27T15:02:24.271Z"
     }
   ]
 }
