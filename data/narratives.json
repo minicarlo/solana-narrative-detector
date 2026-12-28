@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-27T15:02:24.271Z",
+  "timestamp": "2026-12-28T18:30:59.732Z",
   "narratives": [
     {
       "id": "ai-crypto",
       "name": "AI x Crypto",
       "description": "Artificial intelligence meets blockchain",
-      "confidence": 0.96,
+      "confidence": 1,
       "trendingKeywords": [
         "bot",
         "agent"
@@ -30,12 +30,12 @@
           "source": "github"
         },
         {
-          "name": "u-bryanphan-solana-1h-bar-paper-00ada55c-202612261754",
+          "name": "solana-agent-wallet-guard-demo",
           "description": "",
           "source": "github"
         },
         {
-          "name": "Solana-bot",
+          "name": "defi-agent-tools",
           "description": "",
           "source": "github"
         }
@@ -48,75 +48,74 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 7,
+        "github": 8,
         "social": 0
       },
-      "lastUpdated": "2026-12-27T15:02:24.271Z"
+      "lastUpdated": "2026-12-28T18:30:59.732Z"
     },
     {
-      "id": "dev-tools",
-      "name": "Developer Tools",
-      "description": "Tools and infrastructure for developers",
-      "confidence": 0.7779800000000001,
+      "id": "defi-innovation",
+      "name": "DeFi Innovation",
+      "description": "Decentralized finance protocols and innovations",
+      "confidence": 0.9491399999999999,
       "trendingKeywords": [
-        "deploy",
-        "testing",
-        "framework",
-        "compile",
-        "library"
+        "swap",
+        "dex",
+        "perp",
+        "liquidity",
+        "vault"
       ],
       "topProjects": [
         {
-          "name": "hummingbot",
+          "name": "rango-sdk",
           "description": "",
-          "url": "https://github.com/hummingbot/hummingbot",
+          "url": "https://github.com/rango-exchange/rango-sdk",
           "source": "github"
         },
         {
-          "name": "anchor",
+          "name": "pumpfun-bonkfun-bot",
           "description": "",
-          "url": "https://github.com/otter-sec/anchor",
+          "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
           "source": "github"
         },
         {
-          "name": "solang",
+          "name": "erpc",
           "description": "",
-          "url": "https://github.com/hyperledger-solang/solang",
+          "url": "https://github.com/erpc/erpc",
           "source": "github"
         },
         {
-          "name": "solana-playground",
+          "name": "defi-agent-tools",
           "description": "",
-          "url": "https://github.com/solana-playground/solana-playground",
           "source": "github"
         },
         {
-          "name": "metaplex-program-library",
+          "name": "perc",
           "description": "",
-          "url": "https://github.com/metaplex-foundation/metaplex-program-library",
           "source": "github"
         }
       ],
       "projectIdeas": [
-        "Create a Solana program testing framework with auto-generated tests",
-        "Build a no-code contract deployment platform",
-        "Develop a real-time program monitoring and alerting tool",
-        "Create an IDE extension for Solana development"
+        "Build a yield aggregator that auto-compounds across Solana DeFi protocols",
+        "Create a decentralized lending platform with isolated risk markets",
+        "Develop a perpetual DEX with advanced order types",
+        "Build a liquidity mining analytics dashboard"
       ],
       "dataSources": {
         "helius": 0,
-        "github": 5,
+        "github": 7,
         "social": 0
       },
-      "lastUpdated": "2026-12-27T15:02:24.271Z"
+      "lastUpdated": "2026-12-28T18:30:59.732Z"
     },
     {
       "id": "infrastructure",
       "name": "Infrastructure",
       "description": "Core blockchain infrastructure and tooling",
-      "confidence": 0.6261400000000001,
+      "confidence": 0.9061400000000001,
       "trendingKeywords": [
         "node",
+        "bridge",
         "validator"
       ],
       "topProjects": [
@@ -124,6 +123,12 @@
           "name": "solana-web3.js",
           "description": "",
           "url": "https://github.com/solana-foundation/solana-web3.js",
+          "source": "github"
+        },
+        {
+          "name": "rango-sdk",
+          "description": "",
+          "url": "https://github.com/rango-exchange/rango-sdk",
           "source": "github"
         },
         {
@@ -153,52 +158,66 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 4,
+        "github": 6,
         "social": 0
       },
-      "lastUpdated": "2026-12-27T15:02:24.271Z"
+      "lastUpdated": "2026-12-28T18:30:59.732Z"
     },
     {
-      "id": "defi-innovation",
-      "name": "DeFi Innovation",
-      "description": "Decentralized finance protocols and innovations",
-      "confidence": 0.42919999999999997,
+      "id": "dev-tools",
+      "name": "Developer Tools",
+      "description": "Tools and infrastructure for developers",
+      "confidence": 0.7592200000000001,
       "trendingKeywords": [
-        "swap",
-        "dex",
-        "liquidity"
+        "deploy",
+        "testing",
+        "framework",
+        "compile",
+        "build"
       ],
       "topProjects": [
         {
-          "name": "pumpfun-bonkfun-bot",
+          "name": "hummingbot",
           "description": "",
-          "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
+          "url": "https://github.com/hummingbot/hummingbot",
           "source": "github"
         },
         {
-          "name": "erpc",
+          "name": "anchor",
           "description": "",
-          "url": "https://github.com/erpc/erpc",
+          "url": "https://github.com/otter-sec/anchor",
           "source": "github"
         },
         {
-          "name": "daos-fun-redeem",
+          "name": "solang",
+          "description": "",
+          "url": "https://github.com/hyperledger-solang/solang",
+          "source": "github"
+        },
+        {
+          "name": "solana-playground",
+          "description": "",
+          "url": "https://github.com/solana-playground/solana-playground",
+          "source": "github"
+        },
+        {
+          "name": "perc",
           "description": "",
           "source": "github"
         }
       ],
       "projectIdeas": [
-        "Build a yield aggregator that auto-compounds across Solana DeFi protocols",
-        "Create a decentralized lending platform with isolated risk markets",
-        "Develop a perpetual DEX with advanced order types",
-        "Build a liquidity mining analytics dashboard"
+        "Create a Solana program testing framework with auto-generated tests",
+        "Build a no-code contract deployment platform",
+        "Develop a real-time program monitoring and alerting tool",
+        "Create an IDE extension for Solana development"
       ],
       "dataSources": {
         "helius": 0,
-        "github": 3,
+        "github": 5,
         "social": 0
       },
-      "lastUpdated": "2026-12-27T15:02:24.271Z"
+      "lastUpdated": "2026-12-28T18:30:59.732Z"
     },
     {
       "id": "social-consumer",
@@ -217,7 +236,7 @@
           "source": "github"
         },
         {
-          "name": "percolator-meta-lean",
+          "name": "perc",
           "description": "",
           "source": "github"
         }
@@ -233,7 +252,7 @@
         "github": 2,
         "social": 0
       },
-      "lastUpdated": "2026-12-27T15:02:24.271Z"
+      "lastUpdated": "2026-12-28T18:30:59.732Z"
     },
     {
       "id": "gaming-nft",
@@ -259,7 +278,7 @@
         "github": 0,
         "social": 0
       },
-      "lastUpdated": "2026-12-27T15:02:24.271Z"
+      "lastUpdated": "2026-12-28T18:30:59.732Z"
     }
   ]
 }
