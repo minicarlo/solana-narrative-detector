@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T15:48:04.207Z",
+  "timestamp": "2026-12-31T15:57:33.977Z",
   "narratives": [
     {
       "id": "infrastructure",
@@ -56,58 +56,7 @@
         "github": 7,
         "social": 0
       },
-      "lastUpdated": "2026-12-30T15:48:04.206Z"
-    },
-    {
-      "id": "ai-crypto",
-      "name": "AI x Crypto",
-      "description": "Artificial intelligence meets blockchain",
-      "confidence": 1,
-      "trendingKeywords": [
-        "bot",
-        "agent"
-      ],
-      "topProjects": [
-        {
-          "name": "hummingbot",
-          "description": "",
-          "url": "https://github.com/hummingbot/hummingbot",
-          "source": "github"
-        },
-        {
-          "name": "pumpfun-bonkfun-bot",
-          "description": "",
-          "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
-          "source": "github"
-        },
-        {
-          "name": "survival-agent-mcp",
-          "description": "",
-          "source": "github"
-        },
-        {
-          "name": "survival-agent-skills",
-          "description": "",
-          "source": "github"
-        },
-        {
-          "name": "solana-agent-wallet-guard-demo",
-          "description": "",
-          "source": "github"
-        }
-      ],
-      "projectIdeas": [
-        "Create an AI-powered trading assistant with on-chain execution",
-        "Build a decentralized model marketplace for AI agents",
-        "Develop an autonomous agent for DeFi yield optimization",
-        "Create an AI content moderator for DAO governance"
-      ],
-      "dataSources": {
-        "helius": 0,
-        "github": 12,
-        "social": 0
-      },
-      "lastUpdated": "2026-12-30T15:48:04.206Z"
+      "lastUpdated": "2026-12-31T15:57:33.976Z"
     },
     {
       "id": "dev-tools",
@@ -116,11 +65,11 @@
       "confidence": 1,
       "trendingKeywords": [
         "deploy",
+        "build",
         "library",
         "testing",
         "framework",
-        "compile",
-        "build"
+        "compile"
       ],
       "topProjects": [
         {
@@ -162,19 +111,20 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 7,
+        "github": 10,
         "social": 0
       },
-      "lastUpdated": "2026-12-30T15:48:04.207Z"
+      "lastUpdated": "2026-12-31T15:57:33.977Z"
     },
     {
       "id": "defi-innovation",
       "name": "DeFi Innovation",
       "description": "Decentralized finance protocols and innovations",
-      "confidence": 0.64,
+      "confidence": 0.8800000000000001,
       "trendingKeywords": [
         "swap",
-        "dex"
+        "dex",
+        "vault"
       ],
       "topProjects": [
         {
@@ -200,6 +150,11 @@
           "description": "",
           "url": "https://github.com/rango-exchange/rango-client",
           "source": "github"
+        },
+        {
+          "name": "slot-receipts",
+          "description": "",
+          "source": "github"
         }
       ],
       "projectIdeas": [
@@ -210,10 +165,101 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 4,
+        "github": 6,
         "social": 0
       },
-      "lastUpdated": "2026-12-30T15:48:04.206Z"
+      "lastUpdated": "2026-12-31T15:57:33.976Z"
+    },
+    {
+      "id": "ai-crypto",
+      "name": "AI x Crypto",
+      "description": "Artificial intelligence meets blockchain",
+      "confidence": 0.8400000000000001,
+      "trendingKeywords": [
+        "agent",
+        "bot"
+      ],
+      "topProjects": [
+        {
+          "name": "hummingbot",
+          "description": "",
+          "url": "https://github.com/hummingbot/hummingbot",
+          "source": "github"
+        },
+        {
+          "name": "OctoBot",
+          "description": "",
+          "url": "https://github.com/Drakkar-Software/OctoBot",
+          "source": "github"
+        },
+        {
+          "name": "pumpfun-bonkfun-bot",
+          "description": "",
+          "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
+          "source": "github"
+        },
+        {
+          "name": "crypto-trading-bot",
+          "description": "",
+          "source": "github"
+        },
+        {
+          "name": "agent-data-forge-api",
+          "description": "",
+          "source": "github"
+        }
+      ],
+      "projectIdeas": [
+        "Create an AI-powered trading assistant with on-chain execution",
+        "Build a decentralized model marketplace for AI agents",
+        "Develop an autonomous agent for DeFi yield optimization",
+        "Create an AI content moderator for DAO governance"
+      ],
+      "dataSources": {
+        "helius": 0,
+        "github": 6,
+        "social": 0
+      },
+      "lastUpdated": "2026-12-31T15:57:33.977Z"
+    },
+    {
+      "id": "gaming-nft",
+      "name": "Gaming & NFT",
+      "description": "Blockchain gaming and NFT ecosystems",
+      "confidence": 0.36,
+      "trendingKeywords": [
+        "virtual",
+        "game"
+      ],
+      "topProjects": [
+        {
+          "name": "gameboy",
+          "description": "",
+          "source": "github"
+        },
+        {
+          "name": "nenos",
+          "description": "",
+          "source": "github"
+        },
+        {
+          "name": "call-receipts",
+          "description": "",
+          "source": "github"
+        }
+      ],
+      "projectIdeas": [
+        "Create a no-code NFT collection launcher with built-in marketplace",
+        "Build a gaming guild management platform with scholarship tracking",
+        "Develop an on-chain achievement system for games",
+        "Create a metaverse land rental marketplace"
+      ],
+      "dataSources": {
+        "helius": 0,
+        "github": 3,
+        "social": 0
+      },
+      "lastUpdated": "2026-12-31T15:57:33.976Z"
     },
     {
       "id": "social-consumer",
@@ -242,33 +288,7 @@
         "github": 1,
         "social": 0
       },
-      "lastUpdated": "2026-12-30T15:48:04.206Z"
-    },
-    {
-      "id": "gaming-nft",
-      "name": "Gaming & NFT",
-      "description": "Blockchain gaming and NFT ecosystems",
-      "confidence": 0.1,
-      "trendingKeywords": [
-        "game",
-        "gaming",
-        "NFT",
-        "metaverse",
-        "play-to-earn"
-      ],
-      "topProjects": [],
-      "projectIdeas": [
-        "Create a no-code NFT collection launcher with built-in marketplace",
-        "Build a gaming guild management platform with scholarship tracking",
-        "Develop an on-chain achievement system for games",
-        "Create a metaverse land rental marketplace"
-      ],
-      "dataSources": {
-        "helius": 0,
-        "github": 0,
-        "social": 0
-      },
-      "lastUpdated": "2026-12-30T15:48:04.206Z"
+      "lastUpdated": "2026-12-31T15:57:33.977Z"
     }
   ]
 }
