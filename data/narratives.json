@@ -1,6 +1,61 @@
 {
-  "timestamp": "2026-12-31T15:57:33.977Z",
+  "timestamp": "2027-01-01T16:20:01.554Z",
   "narratives": [
+    {
+      "id": "defi-innovation",
+      "name": "DeFi Innovation",
+      "description": "Decentralized finance protocols and innovations",
+      "confidence": 1,
+      "trendingKeywords": [
+        "swap",
+        "dex",
+        "vault",
+        "stake"
+      ],
+      "topProjects": [
+        {
+          "name": "rango-sdk",
+          "description": "",
+          "url": "https://github.com/rango-exchange/rango-sdk",
+          "source": "github"
+        },
+        {
+          "name": "squid-sdk",
+          "description": "",
+          "url": "https://github.com/subsquid/squid-sdk",
+          "source": "github"
+        },
+        {
+          "name": "pumpfun-bonkfun-bot",
+          "description": "",
+          "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
+          "source": "github"
+        },
+        {
+          "name": "rango-client",
+          "description": "",
+          "url": "https://github.com/rango-exchange/rango-client",
+          "source": "github"
+        },
+        {
+          "name": "Solana-Validator-Glance",
+          "description": "",
+          "source": "github"
+        }
+      ],
+      "projectIdeas": [
+        "Build a yield aggregator that auto-compounds across Solana DeFi protocols",
+        "Create a decentralized lending platform with isolated risk markets",
+        "Develop a perpetual DEX with advanced order types",
+        "Build a liquidity mining analytics dashboard"
+      ],
+      "dataSources": {
+        "helius": 0,
+        "github": 8,
+        "social": 0
+      },
+      "lastUpdated": "2027-01-01T16:20:01.554Z"
+    },
     {
       "id": "infrastructure",
       "name": "Infrastructure",
@@ -9,9 +64,9 @@
       "trendingKeywords": [
         "node",
         "bridge",
-        "network",
         "validator",
-        "indexer"
+        "indexer",
+        "network"
       ],
       "topProjects": [
         {
@@ -53,10 +108,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 7,
+        "github": 8,
         "social": 0
       },
-      "lastUpdated": "2026-12-31T15:57:33.976Z"
+      "lastUpdated": "2027-01-01T16:20:01.554Z"
     },
     {
       "id": "dev-tools",
@@ -64,12 +119,12 @@
       "description": "Tools and infrastructure for developers",
       "confidence": 1,
       "trendingKeywords": [
-        "deploy",
-        "build",
         "library",
+        "deploy",
         "testing",
         "framework",
-        "compile"
+        "compile",
+        "build"
       ],
       "topProjects": [
         {
@@ -111,64 +166,10 @@
       ],
       "dataSources": {
         "helius": 0,
-        "github": 10,
+        "github": 8,
         "social": 0
       },
-      "lastUpdated": "2026-12-31T15:57:33.977Z"
-    },
-    {
-      "id": "defi-innovation",
-      "name": "DeFi Innovation",
-      "description": "Decentralized finance protocols and innovations",
-      "confidence": 0.8800000000000001,
-      "trendingKeywords": [
-        "swap",
-        "dex",
-        "vault"
-      ],
-      "topProjects": [
-        {
-          "name": "rango-sdk",
-          "description": "",
-          "url": "https://github.com/rango-exchange/rango-sdk",
-          "source": "github"
-        },
-        {
-          "name": "squid-sdk",
-          "description": "",
-          "url": "https://github.com/subsquid/squid-sdk",
-          "source": "github"
-        },
-        {
-          "name": "pumpfun-bonkfun-bot",
-          "description": "",
-          "url": "https://github.com/chainstacklabs/pumpfun-bonkfun-bot",
-          "source": "github"
-        },
-        {
-          "name": "rango-client",
-          "description": "",
-          "url": "https://github.com/rango-exchange/rango-client",
-          "source": "github"
-        },
-        {
-          "name": "slot-receipts",
-          "description": "",
-          "source": "github"
-        }
-      ],
-      "projectIdeas": [
-        "Build a yield aggregator that auto-compounds across Solana DeFi protocols",
-        "Create a decentralized lending platform with isolated risk markets",
-        "Develop a perpetual DEX with advanced order types",
-        "Build a liquidity mining analytics dashboard"
-      ],
-      "dataSources": {
-        "helius": 0,
-        "github": 6,
-        "social": 0
-      },
-      "lastUpdated": "2026-12-31T15:57:33.976Z"
+      "lastUpdated": "2027-01-01T16:20:01.554Z"
     },
     {
       "id": "ai-crypto",
@@ -176,8 +177,8 @@
       "description": "Artificial intelligence meets blockchain",
       "confidence": 0.8400000000000001,
       "trendingKeywords": [
-        "agent",
-        "bot"
+        "bot",
+        "agent"
       ],
       "topProjects": [
         {
@@ -199,12 +200,12 @@
           "source": "github"
         },
         {
-          "name": "crypto-trading-bot",
+          "name": "solumbo",
           "description": "",
           "source": "github"
         },
         {
-          "name": "agent-data-forge-api",
+          "name": "provian-agent-sdk",
           "description": "",
           "source": "github"
         }
@@ -220,46 +221,7 @@
         "github": 6,
         "social": 0
       },
-      "lastUpdated": "2026-12-31T15:57:33.977Z"
-    },
-    {
-      "id": "gaming-nft",
-      "name": "Gaming & NFT",
-      "description": "Blockchain gaming and NFT ecosystems",
-      "confidence": 0.36,
-      "trendingKeywords": [
-        "virtual",
-        "game"
-      ],
-      "topProjects": [
-        {
-          "name": "gameboy",
-          "description": "",
-          "source": "github"
-        },
-        {
-          "name": "nenos",
-          "description": "",
-          "source": "github"
-        },
-        {
-          "name": "call-receipts",
-          "description": "",
-          "source": "github"
-        }
-      ],
-      "projectIdeas": [
-        "Create a no-code NFT collection launcher with built-in marketplace",
-        "Build a gaming guild management platform with scholarship tracking",
-        "Develop an on-chain achievement system for games",
-        "Create a metaverse land rental marketplace"
-      ],
-      "dataSources": {
-        "helius": 0,
-        "github": 3,
-        "social": 0
-      },
-      "lastUpdated": "2026-12-31T15:57:33.976Z"
+      "lastUpdated": "2027-01-01T16:20:01.554Z"
     },
     {
       "id": "social-consumer",
@@ -288,7 +250,33 @@
         "github": 1,
         "social": 0
       },
-      "lastUpdated": "2026-12-31T15:57:33.977Z"
+      "lastUpdated": "2027-01-01T16:20:01.554Z"
+    },
+    {
+      "id": "gaming-nft",
+      "name": "Gaming & NFT",
+      "description": "Blockchain gaming and NFT ecosystems",
+      "confidence": 0.1,
+      "trendingKeywords": [
+        "game",
+        "gaming",
+        "NFT",
+        "metaverse",
+        "play-to-earn"
+      ],
+      "topProjects": [],
+      "projectIdeas": [
+        "Create a no-code NFT collection launcher with built-in marketplace",
+        "Build a gaming guild management platform with scholarship tracking",
+        "Develop an on-chain achievement system for games",
+        "Create a metaverse land rental marketplace"
+      ],
+      "dataSources": {
+        "helius": 0,
+        "github": 0,
+        "social": 0
+      },
+      "lastUpdated": "2027-01-01T16:20:01.554Z"
     }
   ]
 }
